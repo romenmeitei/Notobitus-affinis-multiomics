@@ -64,6 +64,7 @@ def main():
     reproduce.verify()
     out.mkdir(parents=True)
     run('-m', 'unittest', 'discover', '-s', 'tests', '-v')
+    run("workflow/Discovery/verify.py")
     for script in ['provenance/verify_report.py','workflow/MZReplay/verify.py',
                    'workflow/AnnotationAudit/verify.py','workflow/GenomeAudit/verify.py']:
         run(script)

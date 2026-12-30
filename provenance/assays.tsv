@@ -1,0 +1,5 @@
+assay	material	polarity	vendor	converted	MS1	MS2	SHA256_mzML
+NEG_blank	solvent blank	negative	neg-Solvent.d	neg-Solvent.mzML	414	3600	c825239f18040f35e7b1e1627a88705a0ddfe05a96ec57971b3b4eaad5eec991
+NEG_sample	powder extract	negative	neg-Rojen_powder_MS2.d	neg-Rojen_powder_MS2.mzML	404	3616	15908453bb3d558a67e3cf22f436d6fe37d1f3b2bafcedf7c90167eb47d2916c
+POS_blank	solvent blank	positive	Solvent_MS2.d	Solvent_MS2.mzML	412	3601	c52be827d7f1c6f392aa06439243fac9342d5007992c8574ea44317d146f6719
+POS_sample	powder extract	positive	Rojen_powder_MS2.d	Rojen_powder_MS2.mzML	404	3615	5f6f4801d3f1400fa2e6a9e2c7ef44785faa04ddd92ff9cff7c0ca3f20b1637d

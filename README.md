@@ -1,5 +1,7 @@
 # Notobitus affinis | Reproducible LC–MS and comparative pathway analysis
 
+[Release candidate 1.0.0-rc.1](docs/RELEASE.md) · [Independent genome search](workflow/Discovery/README.md) · [Acquisition and spectral dependencies](provenance/DEPOSIT.md) · [Citation](CITATION.cff)
+
 **Research snapshot · 30 December 2026 · integrated study · author review**
 
 This repository tests how solvent background, ion grouping and spectral evidence affect interpretation of one archived insect powder extract attributed to *Notobitus affinis*. Protein candidates come from a different species, *Leptoglossus phyllopus* (GCA_041002905.1). Their phylogeny provides comparative context only.

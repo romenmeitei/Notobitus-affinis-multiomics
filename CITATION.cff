@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Cite this software by project name, version and repository URL. Cite the manuscript and third-party datasets separately."
+type: software
+title: "Notobitus affinis LC–MS/MS and comparative Kennedy pathway genomics — reproducibility software and supporting results"
+authors:
+  - name: "Notobitus-affinis-multiomics contributors"
+version: "1.0.0-rc.1"
+repository-code: "https://github.com/romenmeitei/Notobitus-affinis-multiomics"
+keywords:
+  - metabolomics
+  - comparative genomics
+  - Kennedy pathway
+  - reproducibility

@@ -11,14 +11,10 @@ The comparative audit includes short coding intervals from GCA_041002905.1, fres
 
 The publication folder includes the integrated manuscript draft and author notes. Review these before sharing.
 
-## Before publication
+## Version 1.0.0-rc.1
 
-1. Confirm specimen identity, collection and voucher documentation, author order, affiliations and institutional permission to distribute derived data. Review original run labels for public disclosure.
-2. Retain the verified source files, repeat vendor conversion and retain the Pilot A execution logs and recover spectral library releases, SIRIUS configuration and upstream genome scripts. Record unavailable inputs explicitly. Deposit raw data and method metadata in appropriate study repositories and add accessions here.
-3. Decide code and data licensing with the rights holders. No license is assigned in this draft. Add a citation file when author metadata and persistent identifiers are settled.
-4. Review the private repository and the latest Actions run before changing visibility. Confirm all authors approve the selected files.
-5. Tag the reviewed commit, archive the release and cite the resulting persistent identifier in the manuscript. Preserve the SHA-256 manifest with that version.
+This research snapshot includes the [cross-species genome search](../workflow/Discovery/README.md), [assay manifest and conversion settings](../provenance/DEPOSIT.md), and [project citation](../CITATION.cff). The citation uses collective attribution until the software author list is confirmed. The manuscript remains a draft.
 
-## Verification record
+No software licence has been granted. The [proposed MIT terms](PROPOSED_LICENSE.md) require rights-holder approval. Data and third-party material are outside that proposal.
 
-The offline calculation was run locally with Python 3.12 on Linux. See verified.json for the 95 tables and links.json for 34 reused inputs. Unit tests cover inventory size, shortlist, tree counts, the blank grid, cross-study overlap and rejection of changed content. Targeted mzML exports were verified separately. IQ-TREE inference and private-library replay were completed in separate audits. See GitHub Actions for hosted results.
+The Zenodo draft has reserved 10.5281/zenodo.25786239. Do not cite it until the archive is published. The raw-data accession remains pending. For the final release, confirm credit and rights, update the manuscript and accession, and archive the tagged source and checksums in that same Zenodo record. Avoid a duplicate automatic deposit.
