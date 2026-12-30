@@ -1,0 +1,11 @@
+Polarity	evidence	features	area_pct
+NEG	Concordant candidate	2	2.310483044
+NEG	No query or superclass	456	42.21270131
+NEG	Query without either	34	38.13635798
+NEG	Superclass without primary match	48	17.34045766
+POS	Concordant candidate	2	0.8182356589
+POS	Concordant with caveat	3	10.63128175
+POS	No query or superclass	1102	35.85729769
+POS	Other primary match	41	25.94098373
+POS	Query without either	20	2.914801883
+POS	Superclass without primary match	72	23.83739929

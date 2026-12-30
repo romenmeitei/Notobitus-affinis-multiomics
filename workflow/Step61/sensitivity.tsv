@@ -1,0 +1,71 @@
+mode	background	grouping	rule	total_n	lipid_n	amide_n	lipid_pct	amide_pct	amide_share	original_amide_pct	leader_without_amides	leader_pct_remaining	lipid_pct_remaining	lipid_pct_fixed_without_amides
+POS	All	Individual	largest	1240	41	28	27.9862064	22.9606435	82.04271479	22.9606435	Organic acids and derivatives	20.01247152	6.523370822	5.025562904
+NEG	All	Individual	largest	540	6	0	3.565090961	0	0	0	Organic acids and derivatives	6.43562073	3.565090961	3.565090961
+POS	Flag14	Individual	largest	1226	35	23	21.77384781	15.01881347	68.97638672	10.91611647	Organic acids and derivatives	13.5497112	7.948858585	6.755034341
+NEG	Flag14	Individual	largest	540	6	0	3.565090961	0	0	0	Organic acids and derivatives	6.43562073	3.565090961	3.565090961
+POS	Focus8	Individual	largest	1234	41	28	33.87311853	27.79042602	82.04271479	22.9606435	Organic acids and derivatives	14.02819302	8.423664853	6.082692503
+NEG	Focus8	Individual	largest	538	6	0	4.207306185	0	0	0	Organic acids and derivatives	7.594932975	4.207306185	4.207306185
+POS	Persistent	Individual	largest	779	29	20	21.32954076	16.46460009	77.19153576	8.028540346	Organic acids and derivatives	11.83086696	5.82380725	4.864940676
+NEG	Persistent	Individual	largest	322	3	0	7.954609128	0	0	0	Organic acids and derivatives	14.14257432	7.954609128	7.954609128
+POS	Union	Individual	largest	770	28	19	25.20684848	18.57030326	73.67165822	6.63804045	Organic acids and derivatives	16.55651087	8.150030625	6.636545222
+NEG	Union	Individual	largest	322	3	0	7.954609128	0	0	0	Organic acids and derivatives	14.14257432	7.954609128	7.954609128
+POS	All	Reviewed	largest	1236	40	27	27.04846754	21.93735026	81.10385636	21.5701436	Organic acids and derivatives	20.08635887	6.547455531	5.111117278
+NEG	All	Reviewed	largest	539	6	0	3.573692811	0	0	0	Organic acids and derivatives	6.20986864	3.573692811	3.573692811
+POS	All	Reviewed	consensus	1236	40	27	27.04846754	21.93735026	81.10385636	21.5701436	Organic acids and derivatives	19.89632695	6.547455531	5.111117278
+NEG	All	Reviewed	consensus	539	6	0	3.573692811	0	0	0	Organic acids and derivatives	6.20986864	3.573692811	3.573692811
+POS	Flag14	Reviewed	largest	1223	35	23	21.85907551	15.07760046	68.97638672	10.91611647	Organic acids and derivatives	13.6121642	7.985496274	6.781475051
+NEG	Flag14	Reviewed	largest	539	6	0	3.573692811	0	0	0	Organic acids and derivatives	6.20986864	3.573692811	3.573692811
+POS	Flag14	Reviewed	consensus	1223	35	23	21.85907551	15.07760046	68.97638672	10.91611647	Organic acids and derivatives	13.37492825	7.985496274	6.781475051
+NEG	Flag14	Reviewed	consensus	539	6	0	3.573692811	0	0	0	Organic acids and derivatives	6.20986864	3.573692811	3.573692811
+POS	Focus8	Reviewed	largest	1230	40	27	32.85578149	26.64730583	81.10385636	21.5701436	Organic acids and derivatives	14.09514561	8.463868621	6.208475665
+NEG	Focus8	Reviewed	largest	537	6	0	4.219291451	0	0	0	Organic acids and derivatives	7.331700582	4.219291451	4.219291451
+POS	Focus8	Reviewed	consensus	1230	40	27	32.85578149	26.64730583	81.10385636	21.5701436	Organic acids and derivatives	13.84949215	8.463868621	6.208475665
+NEG	Focus8	Reviewed	consensus	537	6	0	4.219291451	0	0	0	Organic acids and derivatives	7.331700582	4.219291451	4.219291451
+POS	Persistent	Reviewed	largest	775	28	19	19.13480914	14.09693119	73.67165822	6.63804045	Organic acids and derivatives	11.9137516	5.864607656	5.03787795
+NEG	Persistent	Reviewed	largest	321	3	0	8.013922708	0	0	0	Organoheterocyclic compounds	14.06766394	8.013922708	8.013922708
+POS	Persistent	Reviewed	consensus	775	28	19	19.13480914	14.09693119	73.67165822	6.63804045	Organic acids and derivatives	11.55316075	5.864607656	5.03787795
+NEG	Persistent	Reviewed	consensus	321	3	0	8.013922708	0	0	0	Organoheterocyclic compounds	14.06766394	8.013922708	8.013922708
+POS	Union	Reviewed	largest	767	28	19	25.40828394	18.71870411	73.67165822	6.63804045	Organic acids and derivatives	16.71928882	8.230158936	6.689579838
+NEG	Union	Reviewed	largest	321	3	0	8.013922708	0	0	0	Organoheterocyclic compounds	14.06766394	8.013922708	8.013922708
+POS	Union	Reviewed	consensus	767	28	19	25.40828394	18.71870411	73.67165822	6.63804045	Organic acids and derivatives	16.21324985	8.230158936	6.689579838
+NEG	Union	Reviewed	consensus	321	3	0	8.013922708	0	0	0	Organoheterocyclic compounds	14.06766394	8.013922708	8.013922708
+POS	All	Series	largest	1231	40	27	30.22409031	24.51290279	81.10385636	21.5701436	Organic acids and derivatives	23.21038555	7.565779755	5.711187518
+NEG	All	Series	largest	539	6	0	3.573692811	0	0	0	Organic acids and derivatives	6.20986864	3.573692811	3.573692811
+POS	All	Series	consensus	1231	40	27	30.22409031	24.51290279	81.10385636	21.5701436	Organic acids and derivatives	12.37994255	7.565779755	5.711187518
+NEG	All	Series	consensus	539	6	0	3.573692811	0	0	0	Organic acids and derivatives	6.20986864	3.573692811	3.573692811
+POS	Flag14	Series	largest	1219	35	23	23.80199254	16.41775442	68.97638672	10.91611647	Organic acids and derivatives	15.05972099	8.83469697	7.384238118
+NEG	Flag14	Series	largest	539	6	0	3.573692811	0	0	0	Organic acids and derivatives	6.20986864	3.573692811	3.573692811
+POS	Flag14	Series	consensus	1219	35	23	23.80199254	16.41775442	68.97638672	10.91611647	Organic acids and derivatives	14.79725668	8.83469697	7.384238118
+NEG	Flag14	Series	consensus	539	6	0	3.573692811	0	0	0	Organic acids and derivatives	6.20986864	3.573692811	3.573692811
+POS	Focus8	Series	largest	1230	40	27	32.85578149	26.64730583	81.10385636	21.5701436	Organic acids and derivatives	14.09514561	8.463868621	6.208475665
+NEG	Focus8	Series	largest	537	6	0	4.219291451	0	0	0	Organic acids and derivatives	7.331700582	4.219291451	4.219291451
+POS	Focus8	Series	consensus	1230	40	27	32.85578149	26.64730583	81.10385636	21.5701436	Organic acids and derivatives	13.84949215	8.463868621	6.208475665
+NEG	Focus8	Series	consensus	537	6	0	4.219291451	0	0	0	Organic acids and derivatives	7.331700582	4.219291451	4.219291451
+POS	Persistent	Series	largest	770	28	19	24.51283305	18.05901059	73.67165822	6.63804045	Organic acids and derivatives	16.00019917	7.87618323	6.453822467
+NEG	Persistent	Series	largest	321	3	0	8.013922708	0	0	0	Organoheterocyclic compounds	14.06766394	8.013922708	8.013922708
+POS	Persistent	Series	consensus	770	28	19	24.51283305	18.05901059	73.67165822	6.63804045	Organic acids and derivatives	15.51592473	7.87618323	6.453822467
+NEG	Persistent	Series	consensus	321	3	0	8.013922708	0	0	0	Organoheterocyclic compounds	14.06766394	8.013922708	8.013922708
+POS	Union	Series	largest	767	28	19	25.40828394	18.71870411	73.67165822	6.63804045	Organic acids and derivatives	16.71928882	8.230158936	6.689579838
+NEG	Union	Series	largest	321	3	0	8.013922708	0	0	0	Organoheterocyclic compounds	14.06766394	8.013922708	8.013922708
+POS	Union	Series	consensus	767	28	19	25.40828394	18.71870411	73.67165822	6.63804045	Organic acids and derivatives	16.21324985	8.230158936	6.689579838
+NEG	Union	Series	consensus	321	3	0	8.013922708	0	0	0	Organoheterocyclic compounds	14.06766394	8.013922708	8.013922708
+POS	All	Expanded	largest	1199	36	25	30.72206489	25.35880383	82.54264135	21.41780925	Organic acids and derivatives	22.40946317	7.18539001	5.363261053
+NEG	All	Expanded	largest	534	6	0	3.615224481	0	0	0	Organic acids and derivatives	6.282036627	3.615224481	3.615224481
+POS	All	Expanded	consensus	1199	36	25	30.72206489	25.35880383	82.54264135	21.41780925	Organic acids and derivatives	10.59930555	7.18539001	5.363261053
+NEG	All	Expanded	consensus	534	5	0	2.269418536	0	0	0	Organic acids and derivatives	6.282036627	2.269418536	2.269418536
+POS	Flag14	Expanded	largest	1187	31	21	24.10936086	17.09793078	70.91822499	10.76378211	Organic acids and derivatives	13.56383433	8.457485013	7.01143008
+NEG	Flag14	Expanded	largest	534	6	0	3.615224481	0	0	0	Organic acids and derivatives	6.282036627	3.615224481	3.615224481
+POS	Flag14	Expanded	consensus	1187	31	21	24.10936086	17.09793078	70.91822499	10.76378211	Organic acids and derivatives	12.80311276	8.457485013	7.01143008
+NEG	Flag14	Expanded	consensus	534	5	0	2.269418536	0	0	0	Organic acids and derivatives	6.282036627	2.269418536	2.269418536
+POS	Focus8	Expanded	largest	1198	36	25	33.51930776	27.66772199	82.54264135	21.41780925	Organic acids and derivatives	12.6425711	8.089867947	5.851585774
+NEG	Focus8	Expanded	largest	532	6	0	4.277305978	0	0	0	Organic acids and derivatives	7.432510196	4.277305978	4.277305978
+POS	Focus8	Expanded	consensus	1198	36	25	33.51930776	27.66772199	82.54264135	21.41780925	Organic acids and derivatives	11.93351817	8.089867947	5.851585774
+NEG	Focus8	Expanded	consensus	532	5	0	2.685033121	0	0	0	Organic acids and derivatives	7.432510196	2.685033121	2.685033121
+POS	Persistent	Expanded	largest	738	24	17	25.17339645	19.5245142	77.56011087	6.48570609	Organic nitrogen compounds	14.33137047	7.019382609	5.648882255
+NEG	Persistent	Expanded	largest	317	3	0	8.233826823	0	0	0	Organoheterocyclic compounds	14.45368428	8.233826823	8.233826823
+POS	Persistent	Expanded	consensus	738	24	17	25.17339645	19.5245142	77.56011087	6.48570609	Organic nitrogen compounds	14.33137047	7.019382609	5.648882255
+NEG	Persistent	Expanded	consensus	317	2	0	4.009718715	0	0	0	Organoheterocyclic compounds	14.45368428	4.009718715	4.009718715
+POS	Union	Expanded	largest	735	24	17	26.19492991	20.31681668	77.56011087	6.48570609	Organic acids and derivatives	13.87302771	7.376855422	5.878113229
+NEG	Union	Expanded	largest	317	3	0	8.233826823	0	0	0	Organoheterocyclic compounds	14.45368428	8.233826823	8.233826823
+POS	Union	Expanded	consensus	735	24	17	26.19492991	20.31681668	77.56011087	6.48570609	Organic acids and derivatives	13.29961091	7.376855422	5.878113229
+NEG	Union	Expanded	consensus	317	2	0	4.009718715	0	0	0	Organoheterocyclic compounds	14.45368428	4.009718715	4.009718715

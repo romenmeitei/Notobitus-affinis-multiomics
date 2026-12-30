@@ -1,0 +1,11 @@
+Tree	NNI_warnings	Near_zero_warnings	Identical_notes	Composition_failures	Command
+Selected_Core_70	0	0	1	0	iqtree3 -s inputs/Phosphotransferase_Core_70.faa -st AA -m MFP -B 1000 -alrt 1000 -bnni -T 2 -seed 47048 -pre ./Step47C/Step48_m258ntvC/Phosphotransferase_Core_70 
+Selected_Core_70_reduced	0	0	0	0	iqtree3 -s inputs/Phosphotransferase_Core_70_reduced.faa -st AA -m MFP -B 1000 -alrt 1000 -bnni -T 2 -seed 47048 -pre ./Step47C/Step48_m258ntvC/Phosphotransferase_Core_70_reduced 
+Selected_Core_80	0	0	1	0	iqtree3 -s inputs/Phosphotransferase_Core_80.faa -st AA -m MFP -B 1000 -alrt 1000 -bnni -T 2 -seed 47048 -pre ./Step47C/Step48_m258ntvC/Phosphotransferase_Core_80 
+Selected_Full_70	0	0	0	0	iqtree3 -s inputs/Phosphotransferase_Full_70.faa -st AA -m MFP -B 1000 -alrt 1000 -bnni -T 2 -seed 47048 -pre ./Step47C/Step48_m258ntvC/Phosphotransferase_Full_70 
+Selected_Full_70_reduced	1	0	0	0	iqtree3 -s inputs/Phosphotransferase_Full_70_reduced.faa -st AA -m MFP -B 1000 -alrt 1000 -bnni -T 2 -seed 47048 -pre ./Step47C/Step48_m258ntvC/Phosphotransferase_Full_70_reduced 
+Selected_Full_80	0	0	0	0	iqtree3 -s inputs/Phosphotransferase_Full_80.faa -st AA -m MFP -B 1000 -alrt 1000 -bnni -T 2 -seed 47048 -pre ./Step47C/Step48_m258ntvC/Phosphotransferase_Full_80 
+Fixed_Core	0	0	1	0	iqtree3 -s inputs/Core.faa -st AA -m LG+G4 -B 1000 -alrt 1000 -bnni -T 2 -seed 49027 -pre ./Step49B/Step49B_ML_oOTROeCT/Core 
+Fixed_Full	1	0	0	0	iqtree3 -s inputs/Full.faa -st AA -m LG+G4 -B 1000 -alrt 1000 -bnni -T 2 -seed 49027 -pre ./Step49B/Step49B_ML_oOTROeCT/Full 
+Fixed_Matched	0	0	1	0	iqtree3 -s inputs/Matched.faa -st AA -m LG+G4 -B 1000 -alrt 1000 -bnni -T 2 -seed 49027 -pre ./Step49B/Step49B_ML_oOTROeCT/Matched 
+Fixed_Outside	0	1	0	0	iqtree3 -s inputs/Outside.faa -st AA -m LG+G4 -B 1000 -alrt 1000 -bnni -T 2 -seed 49027 -pre ./Step49B/Step49B_ML_oOTROeCT/Outside 

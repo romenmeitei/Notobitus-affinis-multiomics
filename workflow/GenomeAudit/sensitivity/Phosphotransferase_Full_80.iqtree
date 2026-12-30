@@ -1,0 +1,176 @@
+IQ-TREE 3.0.1 built May  5 2025
+
+Input file name: g6/matrices/Phosphotransferase_Full_80.faa
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 47048
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Hector Banos, Andrew J. Roger,
+Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman, Matthew W. Hahn,
+Gavin Huttley, Robert Lanfear, Bui Quang Minh (2025)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Submitted.
+
+Please also cite the following paper(s) for the feature(s) that you used:
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 11 sequences with 362 amino-acid sites
+Number of constant sites: 51 (= 14.0884% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 51 (= 14.0884% of all sites)
+Number of parsimony informative sites: 257
+Number of distinct site patterns: 323
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+F+G4
+
+State frequencies: (empirical counts from alignment)
+
+  pi(A) = 0.0672
+  pi(R) = 0.0286
+  pi(N) = 0.0312
+  pi(D) = 0.0312
+  pi(C) = 0.0340
+  pi(Q) = 0.0309
+  pi(E) = 0.0278
+  pi(G) = 0.0570
+  pi(H) = 0.0276
+  pi(I) = 0.0828
+  pi(L) = 0.1252
+  pi(K) = 0.0291
+  pi(M) = 0.0210
+  pi(F) = 0.0672
+  pi(P) = 0.0475
+  pi(S) = 0.0728
+  pi(T) = 0.0593
+  pi(W) = 0.0312
+  pi(Y) = 0.0429
+  pi(V) = 0.0856
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.0051
+
+ Category  Relative_rate  Proportion
+  1         0.1380         0.2500
+  2         0.4783         0.2500
+  3         1.0008         0.2500
+  4         2.3829         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -5396.8023 (s.e. 135.8347)
+Unconstrained log-likelihood (without tree): -2060.7639
+Number of free parameters (#branches + #model parameters): 39
+Akaike information criterion (AIC) score: 10871.6047
+Corrected Akaike information criterion (AICc) score: 10881.2941
+Bayesian information criterion (BIC) score: 11023.3788
+
+Total tree length (sum of branch lengths): 6.5452
+Sum of internal branch lengths: 3.8043 (58.1235% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'CHOL_REF_0045' is drawn at root
+Numbers in parentheses are SH-aLRT support (%) / ultrafast bootstrap support (%)
+
++**CHOL_REF_0045
+|
++**CHOL_REF_0050
+|
+|        +--CHOL_REF_0056
+|     +--| (92.9/86)
+|     |  +--MP000024_RECONCILED
+|  +--| (32.8/33)
+|  |  |     +--CHOL_REF_0085
+|  |  |  +--| (38.8/41)
+|  |  |  |  |                                          +---CHOL_REF_0123
+|  |  |  |  |                                      +---| (94.4/91)
+|  |  |  |  |                                      |   +----MP000027_RECONCILED
+|  |  |  |  +--------------------------------------| (100/100)
+|  |  |  |                                         +------------CTRL_Q9C0D9
+|  |  +--| (99.7/65)
+|  |     |     +----CTRL_Q8WUD6
+|  |     +-----| (100/99)
+|  |           +--CTRL_Q9Y6K0
++--| (100/100)
+   +--CHOL_REF_0091
+
+Tree in newick format:
+
+(CHOL_REF_0045:0.0000010000,CHOL_REF_0050:0.0000010000,(((CHOL_REF_0056:0.1195737066,MP000024_RECONCILED:0.2023848304)92.9/86:0.0557616203,((CHOL_REF_0085:0.2462524934,((CHOL_REF_0123:0.2794842718,MP000027_RECONCILED:0.3838302858)94.4/91:0.3060025553,CTRL_Q9C0D9:0.8437521086)100/100:2.5261992270)38.8/41:0.1085312621,(CTRL_Q8WUD6:0.3814544767,CTRL_Q9Y6K0:0.2025982420)100/99:0.4432827506)99.7/65:0.2255858369)32.8/33:0.0148251079,CHOL_REF_0091:0.0815853378)100/100:0.1241421589);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -5396.803605
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--CHOL_REF_0045
+|
++--CHOL_REF_0050
+|
+|        +--CHOL_REF_0056
+|     +--| (86)
+|     |  +--MP000024_RECONCILED
+|  +--| (33)
+|  |  |     +--CHOL_REF_0085
+|  |  |  +--| (41)
+|  |  |  |  |                                          +---CHOL_REF_0123
+|  |  |  |  |                                      +---| (91)
+|  |  |  |  |                                      |   +----MP000027_RECONCILED
+|  |  |  |  +--------------------------------------| (100)
+|  |  |  |                                         +------------CTRL_Q9C0D9
+|  |  +--| (65)
+|  |     |     +----CTRL_Q8WUD6
+|  |     +-----| (99)
+|  |           +--CTRL_Q9Y6K0
++--| (100)
+   +--CHOL_REF_0091
+
+
+Consensus tree in newick format: 
+
+(CHOL_REF_0045:0.0000023523,CHOL_REF_0050:0.0000023523,(((CHOL_REF_0056:0.1195269158,MP000024_RECONCILED:0.2022504844)86:0.0557591271,((CHOL_REF_0085:0.2404292621,((CHOL_REF_0123:0.2794059750,MP000027_RECONCILED:0.3834681078)91:0.3057393515,CTRL_Q9C0D9:0.8432442035)100:2.5256528434)41:0.1128121691,(CTRL_Q8WUD6:0.3812212154,CTRL_Q9Y6K0:0.2025480737)99:0.4430023871)65:0.2257343431)33:0.0148245848,CHOL_REF_0091:0.0815234559)100:0.1241253783);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t g6/sensitivity/Phosphotransferase_Full_80.treefile -m "LG+F+G4{1.00513}" --length 362
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s g6/matrices/Phosphotransferase_Full_80.faa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s g6/matrices/Phosphotransferase_Full_80.faa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Tue Dec 29 12:09:20 2026
+Total CPU time used: 74.678103 seconds (0h:1m:14s)
+Total wall-clock time used: 84.8347939 seconds (0h:1m:24s)
+

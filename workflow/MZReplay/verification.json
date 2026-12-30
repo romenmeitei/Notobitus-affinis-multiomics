@@ -1,0 +1,22 @@
+[
+  {
+    "mode": "POS",
+    "rows": 2945,
+    "sample_detected": 1506,
+    "retained3": 1247,
+    "retained5": 1240,
+    "retained10": 1238,
+    "max_area_error_pp": 4.939808562198778e-10,
+    "csv_sha256": "d13f7ced5268a35100d4e857bcbd4bf34836f4180a855c169bc4719d871da7a2"
+  },
+  {
+    "mode": "NEG",
+    "rows": 1088,
+    "sample_detected": 611,
+    "retained3": 545,
+    "retained5": 540,
+    "retained10": 538,
+    "max_area_error_pp": 4.931246522232868e-10,
+    "csv_sha256": "6aa21a18ed9f87dc5ebeaa1e65872b82776c932df580dc817ddc65fa8edbaf92"
+  }
+]

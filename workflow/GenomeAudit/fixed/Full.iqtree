@@ -1,0 +1,155 @@
+IQ-TREE 3.0.1 built May  5 2025
+
+Input file name: Step49B/inputs/Full.faa
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 49027
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Hector Banos, Andrew J. Roger,
+Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman, Matthew W. Hahn,
+Gavin Huttley, Robert Lanfear, Bui Quang Minh (2025)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Submitted.
+
+Please also cite the following paper(s) for the feature(s) that you used:
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 11 sequences with 380 amino-acid sites
+Number of constant sites: 51 (= 13.4211% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 51 (= 13.4211% of all sites)
+Number of parsimony informative sites: 267
+Number of distinct site patterns: 341
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.0793
+
+ Category  Relative_rate  Proportion
+  1         0.1525         0.2500
+  2         0.4994         0.2500
+  3         1.0120         0.2500
+  4         2.3362         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -5747.5217 (s.e. 137.6706)
+Unconstrained log-likelihood (without tree): -2185.2538
+Number of free parameters (#branches + #model parameters): 20
+Akaike information criterion (AIC) score: 11535.0434
+Corrected Akaike information criterion (AICc) score: 11537.3832
+Bayesian information criterion (BIC) score: 11613.8468
+
+Total tree length (sum of branch lengths): 6.1532
+Sum of internal branch lengths: 3.5228 (57.2509% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'CHOL_REF_0045' is drawn at root
+Numbers in parentheses are SH-aLRT support (%) / ultrafast bootstrap support (%)
+
++--CHOL_REF_0045
+|
++**CHOL_REF_0050
+|
+|        +--CHOL_REF_0056
+|     +--| (97.8/96)
+|     |  +--MP000024_RECONCILED
+|  +--| (10.6/40)
+|  |  +--CHOL_REF_0091
++--| (98.7/100)
+   |     +--CHOL_REF_0085
+   |  +--| (59.9/43)
+   |  |  |                                          +---CHOL_REF_0123
+   |  |  |                                     +----| (94.7/91)
+   |  |  |                                     |    +-----MP000027_RECONCILED
+   |  |  +-------------------------------------| (100/100)
+   |  |                                        +------------CTRL_Q9C0D9
+   +--| (99.1/57)
+      |      +-----CTRL_Q8WUD6
+      +------| (100/99)
+             +--CTRL_Q9Y6K0
+
+Tree in newick format:
+
+(CHOL_REF_0045:0.0026820066,CHOL_REF_0050:0.0000010000,(((CHOL_REF_0056:0.1222309398,MP000024_RECONCILED:0.1936059418)97.8/96:0.0824538539,CHOL_REF_0091:0.0726831834)10.6/40:0.0197074489,((CHOL_REF_0085:0.2164216386,((CHOL_REF_0123:0.2703955024,MP000027_RECONCILED:0.3749384296)94.7/91:0.2958448996,CTRL_Q9C0D9:0.7899888938)100/100:2.2377393380)59.9/43:0.1199746359,(CTRL_Q8WUD6:0.3745642946,CTRL_Q9Y6K0:0.2129360254)100/99:0.4542984138)99.1/57:0.2085517273)98.7/100:0.1042125584);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -5747.522381
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--CHOL_REF_0045
+|
++--CHOL_REF_0050
+|
+|        +--CHOL_REF_0056
+|     +--| (96)
+|     |  +--MP000024_RECONCILED
+|  +--| (40)
+|  |  +--CHOL_REF_0091
++--| (100)
+   |     +--CHOL_REF_0085
+   |  +--| (43)
+   |  |  |                                          +---CHOL_REF_0123
+   |  |  |                                     +----| (91)
+   |  |  |                                     |    +-----MP000027_RECONCILED
+   |  |  +-------------------------------------| (100)
+   |  |                                        +------------CTRL_Q9C0D9
+   +--| (57)
+      |      +-----CTRL_Q8WUD6
+      +------| (99)
+             +--CTRL_Q9Y6K0
+
+
+Consensus tree in newick format: 
+
+(CHOL_REF_0045:0.0026804676,CHOL_REF_0050:0.0000022879,(((CHOL_REF_0056:0.1221997454,MP000024_RECONCILED:0.1935057420)96:0.0824389550,CHOL_REF_0091:0.0726309417)40:0.0196760107,((CHOL_REF_0085:0.2120080752,((CHOL_REF_0123:0.2703450301,MP000027_RECONCILED:0.3746610661)91:0.2957417949,CTRL_Q9C0D9:0.7895346504)100:2.2381123834)43:0.1230813585,(CTRL_Q8WUD6:0.3743884294,CTRL_Q9Y6K0:0.2129042108)99:0.4540530095)57:0.2087404034)100:0.1042615025);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t fixed/Full.treefile -m "LG+G4{1.07929}" --length 380
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s Step49B/inputs/Full.faa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s Step49B/inputs/Full.faa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Tue Dec 29 12:03:59 2026
+Total CPU time used: 144.628645 seconds (0h:2m:24s)
+Total wall-clock time used: 84.82404881 seconds (0h:1m:24s)
+

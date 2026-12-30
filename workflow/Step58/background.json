@@ -1,0 +1,27 @@
+{
+  "verified_source_files": 44,
+  "baseline_rows_reconciled": 84,
+  "excluded_ids": [
+    "POS_A_F0491",
+    "POS_A_F0558",
+    "POS_A_F0622",
+    "POS_A_F0880",
+    "POS_A_F0905",
+    "POS_A_F0933",
+    "POS_A_F1096",
+    "POS_A_F1143",
+    "POS_A_F1187",
+    "POS_A_F1255",
+    "POS_A_F1256",
+    "POS_A_F1348",
+    "POS_A_F1357",
+    "POS_A_F1380"
+  ],
+  "source_modified": false,
+  "thresholds": [
+    0.5,
+    0.7,
+    0.9
+  ],
+  "note": "Targeted sensitivity only; not confirmed contaminants. Negative unchanged by positive-only exclusion list."
+}

@@ -1,0 +1,41 @@
+ID	Reporting_name	Confidence	Scenario	Key_count	Top_cosine	Key	Name	SIRIUS_ranks	Second_cosine	Second_key	Second_name	Second_ranks	Margin
+POS_A_F0006	Choline	Putative structure	S1	1	0.9596690589323295	OEYIOHPDSNJKLS	Choline	1					NA
+POS_A_F0006	Choline	Putative structure	S2	1	0.9596690589323295	OEYIOHPDSNJKLS	Choline	1					NA
+POS_A_F0006	Choline	Putative structure	S3	1	0.8742698644662996	OEYIOHPDSNJKLS	Choline	1					NA
+POS_A_F0019	Proline (stereochemistry unresolved)	Putative structure	S1	1	0.9976276704511906	ONIBWKKTOPOVIA	D-Proline						NA
+POS_A_F0019	Proline (stereochemistry unresolved)	Putative structure	S2	1	0.9976276704511906	ONIBWKKTOPOVIA	D-Proline						NA
+POS_A_F0019	Proline (stereochemistry unresolved)	Putative structure	S3	1	0.9976276704511906	ONIBWKKTOPOVIA	D-Proline						NA
+POS_A_F0947	MAG 16:0	Tentative lipid species	S1	2	0.9733732043121184	QHZLMUACJMDIAE	Spectral Match to 1-Hexadecanoyl-sn-glycerol from NIST14	1	0.7502253303832835	QDKBEJZVRCVOPZ	Ceratodictyol		0.22314787392883484
+POS_A_F0947	MAG 16:0	Tentative lipid species	S2	0									NA
+POS_A_F0947	MAG 16:0	Tentative lipid species	S3	0									NA
+POS_A_F0041	Glycerophosphocholine	Putative structure	S1	1	0.9952477515621126	SUHOQUVVVLNYQR	SN-GLYCERO-3-PHOSPHOCHOLINE	1					NA
+POS_A_F0041	Glycerophosphocholine	Putative structure	S2	1	0.9952477515621126	SUHOQUVVVLNYQR	SN-GLYCERO-3-PHOSPHOCHOLINE	1					NA
+POS_A_F0041	Glycerophosphocholine	Putative structure	S3	1	0.9913489775296599	SUHOQUVVVLNYQR	sn-Glycero-3-phosphocholine	1					NA
+POS_A_F0069	Leucine/isoleucine-like amino acid	Isomer or ion ambiguity	S1	3	0.9470034870917682	ROHFNLRQFUQHCH	L-leucine		0.9400040590190155	AGPKZVBTJJNPAG	L-isoleucine		0.006999428072752667
+POS_A_F0069	Leucine/isoleucine-like amino acid	Isomer or ion ambiguity	S2	3	0.9470034870917682	ROHFNLRQFUQHCH	L-leucine		0.9400040590190155	AGPKZVBTJJNPAG	L-isoleucine		0.006999428072752667
+POS_A_F0069	Leucine/isoleucine-like amino acid	Isomer or ion ambiguity	S3	3	0.9470034870917682	ROHFNLRQFUQHCH	L-leucine		0.9400040590190155	AGPKZVBTJJNPAG	L-isoleucine		0.006999428072752667
+POS_A_F0059	Adenine-containing nucleoside isomer	Isomer or ion ambiguity	S1	2	0.9979057105840454	OIRDTQYFTABQOQ	Vidarabine	1	0.9392385410790196	YKBGVTZYEHREMT	2'-Deoxyguanosine		0.05866716950502582
+POS_A_F0059	Adenine-containing nucleoside isomer	Isomer or ion ambiguity	S2	2	0.9979057105840454	OIRDTQYFTABQOQ	Vidarabine	1	0.9392385410790196	YKBGVTZYEHREMT	2'-Deoxyguanosine		0.05866716950502582
+POS_A_F0059	Adenine-containing nucleoside isomer	Isomer or ion ambiguity	S3	2	0.9979057105840454	OIRDTQYFTABQOQ	Vidarabine	1	0.9392385410790196	YKBGVTZYEHREMT	2'-Deoxyguanosine		0.05866716950502582
+POS_A_F0056	Uric acid	Putative structure	S1	1	0.9450124966767348	LEHOTFFKMJEONL	Uric acid	1					NA
+POS_A_F0056	Uric acid	Putative structure	S2	1	0.9450124966767348	LEHOTFFKMJEONL	Uric acid	1					NA
+POS_A_F0056	Uric acid	Putative structure	S3	1	0.9450124966767348	LEHOTFFKMJEONL	Uric acid	1					NA
+POS_A_F0055	Adenine	Putative structure	S1	1	0.9796346234312289	GFFGJBXGBJISGV	ADENINE HYDROCHLORIDE	1					NA
+POS_A_F0055	Adenine	Putative structure	S2	1	0.9796346234312289	GFFGJBXGBJISGV	ADENINE HYDROCHLORIDE	1					NA
+POS_A_F0055	Adenine	Putative structure	S3	1	0.9763161987713967	GFFGJBXGBJISGV	Adenine	1					NA
+POS_A_F0086	Phenylalanine-like	Tentative structure	S1	15	0.9870968767392164	COLNVLDHVKWLRT	L-phenylalanine		0.9707955342312325	WVCASPXIFQJXHO	(E)-2-methylbut-2-enoic-acid_L-threonine (known isomers: 12; isobaric peaks: 1)		0.016301342507983874
+POS_A_F0086	Phenylalanine-like	Tentative structure	S2	2	0.9870968767392164	COLNVLDHVKWLRT	L-phenylalanine		0.8694610425984851	CTFOHWIEFNJZHC	p-Tolylamino-acetic acid		0.11763583414073131
+POS_A_F0086	Phenylalanine-like	Tentative structure	S3	1	0.9870968767392164	COLNVLDHVKWLRT	L-phenylalanine						NA
+POS_A_F0796	LPC 18:1	Putative lipid species	S1	1	0.9771838585900804	YAMUFBLWGFFICM	Spectral Match to 1-(9Z-Octadecenoyl)-sn-glycero-3-phosphocholine from NIST14	3					NA
+POS_A_F0796	LPC 18:1	Putative lipid species	S2	1	0.9177423981428054	YAMUFBLWGFFICM	1-Oleoylglycerophosphocholine	3					NA
+POS_A_F0796	LPC 18:1	Putative lipid species	S3	0									NA
+POS_A_F0651	LPC 16:1	Putative lipid species	S1	0									NA
+POS_A_F0651	LPC 16:1	Putative lipid species	S2	0									NA
+POS_A_F0651	LPC 16:1	Putative lipid species	S3	0									NA
+POS_A_F0629	LPE 16:1	Tentative lipid species	S1	0									NA
+POS_A_F0629	LPE 16:1	Tentative lipid species	S2	0									NA
+POS_A_F0629	LPE 16:1	Tentative lipid species	S3	0									NA
+NEG_A_F0014	Putative uric acid	Putative structure	NEG	1	0.976543414180918	LEHOTFFKMJEONL	Uric acid	1					NA
+NEG_A_F0003	Tentative taurine	Tentative structure	NEG	0									NA
+NEG_A_F0053	Putative protocatechuic aldehyde	Putative structure	NEG	1	0.9034130798082445	IBGBGRVKPALMCQ	Protocatechuic aldehyde	1					NA
+NEG_A_F0198	Tentative LPE 18:1	Tentative lipid species	NEG	0									NA

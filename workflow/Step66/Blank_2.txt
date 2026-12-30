@@ -1,0 +1,2 @@
+run	scan	seconds	precursor	ppm	energy	base	product	pct
+Blank_2	250	41.68900000002	258.110159845609	-1.0966772778786549		14474.837353657329		0

@@ -1,0 +1,16 @@
+Matrix	Tips	Sites	Informative	BIC_model	Log_likelihood	Composition_failures	NNI_warnings	Near_zero_warnings	Identical_notes
+Cytidylyltransferase_Full_70	11	271	200	LG+G4	-3813.4863	0	1	1	0
+Cytidylyltransferase_Full_70_reduced	10	273	194	LG+G4	-3637.5324	0	0	0	0
+Cytidylyltransferase_Full_80	11	257	192	LG+G4	-3577.3442	0	0	1	0
+Cytidylyltransferase_Primary_70	11	126	85	WAG+G4	-1424.0674	0	2	1	0
+Cytidylyltransferase_Primary_70_reduced	10	126	84	LG+G4	-1359.6851	0	1	1	0
+Kinase_Core_70	11	287	205	LG+G4	-5232.3906	0	0	0	0
+Kinase_Core_80	11	282	203	LG+G4	-5113.3255	0	0	0	0
+Kinase_Full_70	11	335	243	LG+G4	-6332.1029	0	0	0	0
+Kinase_Full_80	11	320	236	LG+G4	-6011.4995	0	0	0	0
+Phosphotransferase_Core_70	11	131	70	MTZOA+G4	-1482.3212	0	0	0	1
+Phosphotransferase_Core_70_reduced	9	131	54	MTZOA+G4	-1369.7917	0	0	0	0
+Phosphotransferase_Core_80	11	119	67	MTZOA+G4	-1395.6611	0	0	0	1
+Phosphotransferase_Full_70	11	380	267	LG+F+G4	-5665.3446	0	0	0	0
+Phosphotransferase_Full_70_reduced	9	384	206	LG+F+G4	-5240.3974	0	1	0	0
+Phosphotransferase_Full_80	11	366	259	LG+F+G4	-5462.1424	0	0	0	0

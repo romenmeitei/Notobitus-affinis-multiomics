@@ -1,0 +1,7 @@
+Branch	Step	Substrate	Product	Leptoglossus_candidate	Interpretation	Notobitus_priority_evidence
+Choline	1	Choline	Phosphocholine	MP000004, MP000005	CHK-like, alpha/beta unresolved	POS_A_F0006 substrate only
+Choline	2	Phosphocholine	CDP-choline	MP000013	PCYT1-like, local placement uncertain	Neither node prioritized
+Choline	3	CDP-choline	Phosphatidylcholine	MP000024	bbc-like, specificity unresolved	Neither node prioritized. GPC and LPC are contextual only
+Ethanolamine	1	Ethanolamine	Phosphoethanolamine	MP000006	ETNK-like	Neither node prioritized
+Ethanolamine	2	Phosphoethanolamine	CDP-ethanolamine	MP000017	PCYT2-like	Neither node prioritized
+Ethanolamine	3	CDP-ethanolamine	Phosphatidylethanolamine	MP000027	EPT-like, partial domain, no Sec inference	Neither node prioritized. LPE is contextual only

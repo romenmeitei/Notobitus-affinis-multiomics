@@ -1,0 +1,25 @@
+role	ppm	minimum_pct	events	selected_mz
+sample	5	0	5	258.110443115234
+sample	5	1	5	258.110443115234
+sample	5	5	5	258.110443115234
+sample	5	10	5	258.110443115234
+sample	10	0	6	258.110443115234
+sample	10	1	6	258.110443115234
+sample	10	5	6	258.110443115234
+sample	10	10	6	258.110443115234
+sample	20	0	6	258.110443115234
+sample	20	1	6	258.110443115234
+sample	20	5	6	258.110443115234
+sample	20	10	6	258.110443115234
+blank	5	0	0	
+blank	5	1	0	
+blank	5	5	0	
+blank	5	10	0	
+blank	10	0	0	
+blank	10	1	0	
+blank	10	5	0	
+blank	10	10	0	
+blank	20	0	0	
+blank	20	1	0	
+blank	20	5	0	
+blank	20	10	0	

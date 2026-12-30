@@ -1,0 +1,9 @@
+Polarity,Module,Historical,Recomputed,Strict,Formatting_only,Full_normalized,Core,Residual_metadata,Additional,Historical_features,Recomputed_features
+NEG,Formula,590,590,590,0,590,590,0,0,70,70
+NEG,Quality,84,84,84,0,84,84,0,0,84,84
+NEG,CANOPUS,214,248,214,0,214,214,0,34,52,56
+NEG,Structure,430,432,393,37,430,430,0,2,47,48
+POS,Formula,1239,1239,1239,0,1239,1239,0,0,138,138
+POS,Quality,138,138,138,0,138,138,0,0,138,138
+POS,CANOPUS,610,610,610,0,610,610,0,0,128,128
+POS,Structure,1150,1150,1014,116,1130,1150,20,0,122,122

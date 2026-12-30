@@ -1,0 +1,317 @@
+IQ-TREE 3.0.1 built May  5 2025
+
+Input file name: Step47C/inputs/Phosphotransferase_Full_70.faa
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 47048
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Hector Banos, Andrew J. Roger,
+Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman, Matthew W. Hahn,
+Gavin Huttley, Robert Lanfear, Bui Quang Minh (2025)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Submitted.
+
+Please also cite the following paper(s) for the feature(s) that you used:
+
+To cite ModelFinder please use: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 11 sequences with 380 amino-acid sites
+Number of constant sites: 51 (= 13.4211% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 51 (= 13.4211% of all sites)
+Number of parsimony informative sites: 267
+Number of distinct site patterns: 341
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: LG+F+G4
+
+List of models sorted by BIC scores: 
+
+Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+LG+F+G4           -5665.982   11409.964 +    0.636   11419.140 +    0.664   11563.631 +    0.761
+Q.PFAM+F+G4       -5667.293   11412.586 +    0.171   11421.762 +    0.179   11566.252 +    0.205
+LG+F+I+G4         -5666.485   11412.969 +    0.141   11422.645 +    0.115   11570.576 -   0.0236
+Q.PFAM+F+I+G4     -5667.531   11415.063 -   0.0497   11424.738 -   0.0404   11572.670 -  0.00829
+Q.YEAST+F+G4      -5672.277   11422.555 -  0.00117   11431.731 -  0.00122   11576.221 -   0.0014
+Q.YEAST+F+I+G4    -5672.403   11424.807 -  0.00038   11434.482 -  0.00031   11582.414 - 6.35e-05
+Q.INSECT+F+G4     -5683.314   11444.628 - 1.89e-08   11453.805 - 1.97e-08   11598.295 - 2.26e-08
+MTINV+F+G4        -5684.608   11447.216 - 5.18e-09   11456.393 - 5.41e-09   11600.883 -  6.2e-09
+Q.INSECT+F+I+G4   -5683.435   11446.869 - 6.16e-09   11456.545 - 5.01e-09   11604.476 - 1.03e-09
+VT+F+G4           -5687.558   11453.115 - 2.71e-10   11462.291 - 2.83e-10   11606.782 - 3.25e-10
+MTINV+F+I+G4      -5684.620   11449.240 - 1.88e-09   11458.916 - 1.53e-09   11606.847 - 3.14e-10
+WAG+F+G4          -5689.909   11457.818 - 2.58e-11   11466.994 -  2.7e-11   11611.485 - 3.09e-11
+VT+F+I+G4         -5687.598   11455.197 - 9.58e-11   11464.872 - 7.79e-11   11612.804 -  1.6e-11
+LG+G4             -5747.523   11535.047 - 4.38e-28   11537.387 -  1.4e-26   11613.850 - 9.47e-12
+Q.PFAM+G4         -5748.097   11536.194 - 2.47e-28   11538.534 - 7.87e-27   11614.997 - 5.34e-12
+WAG+F+I+G4        -5690.130   11460.261 - 7.61e-12   11469.936 - 6.19e-12   11617.868 - 1.27e-12
+LG+I+G4           -5748.073   11538.145 - 9.31e-29   11540.726 - 2.63e-27   11620.889 - 2.81e-13
+Q.PFAM+I+G4       -5748.301   11538.601 - 7.41e-29   11541.182 - 2.09e-27   11621.345 - 2.23e-13
+RTREV+F+G4        -5699.463   11476.927 - 1.83e-15   11486.103 - 1.91e-15   11630.594 - 2.19e-15
+LG+R2             -5753.595   11549.190 - 3.72e-31   11551.771 - 1.05e-29   11631.933 - 1.12e-15
+LG+I+R2           -5750.962   11545.924 - 1.91e-30   11548.758 - 4.74e-29   11632.607 - 8.01e-16
+LG+R3             -5748.490   11542.980 - 8.31e-30   11546.081 - 1.81e-28   11633.603 - 4.87e-16
+CPREV+F+G4        -5701.834   11481.667 - 1.71e-16   11490.844 - 1.79e-16   11635.334 - 2.05e-16
+RTREV+F+I+G4      -5699.470   11478.939 - 6.69e-16   11488.615 - 5.45e-16   11636.546 - 1.12e-16
+LG+I+R3           -5748.450   11544.900 - 3.18e-30   11548.281 - 6.02e-29   11639.464 -  2.6e-17
+PMB+G4            -5760.777   11561.553 - 7.69e-34   11563.893 - 2.45e-32   11640.357 - 1.66e-17
+MTZOA+F+G4        -5704.583   11487.167 - 1.09e-17   11496.343 - 1.14e-17   11640.834 - 1.31e-17
+CPREV+F+I+G4      -5701.838   11483.677 - 6.26e-17   11493.352 -  5.1e-17   11641.284 - 1.05e-17
+JTT+F+G4          -5706.043   11490.086 - 2.54e-18   11499.263 - 2.65e-18   11643.753 - 3.04e-18
+PMB+I+G4          -5760.774   11563.548 - 2.84e-34   11566.129 - 8.02e-33   11646.292 - 8.55e-19
+Q.INSECT+G4       -5763.750   11567.501 - 3.93e-35   11569.840 - 1.25e-33   11646.304 -  8.5e-19
+MTZOA+F+I+G4      -5704.654   11489.309 - 3.75e-18   11498.985 - 3.05e-18   11646.916 - 6.26e-19
+JTTDCMUT+F+G4     -5707.795   11493.589 - 4.41e-19   11502.766 -  4.6e-19   11647.256 - 5.28e-19
+JTT+F+I+G4        -5706.276   11492.552 - 7.41e-19   11502.227 - 6.03e-19   11650.159 - 1.24e-19
+Q.INSECT+I+G4     -5763.820   11569.639 - 1.35e-35   11572.220 - 3.81e-34   11652.383 - 4.07e-20
+BLOSUM62+F+G4     -5710.661   11499.321 - 2.51e-20   11508.498 - 2.62e-20   11652.988 - 3.01e-20
+JTTDCMUT+F+I+G4   -5707.865   11495.730 - 1.51e-19   11505.405 - 1.23e-19   11653.336 - 2.52e-20
+Q.PLANT+F+G4      -5711.586   11501.173 - 9.94e-21   11510.349 - 1.04e-20   11654.840 - 1.19e-20
+PMB+F+G4          -5712.779   11503.557 - 3.02e-21   11512.734 - 3.15e-21   11657.224 - 3.61e-21
+BLOSUM62+F+I+G4   -5710.694   11501.387 - 8.93e-21   11511.063 - 7.27e-21   11658.994 - 1.49e-21
+Q.PLANT+F+I+G4    -5711.688   11503.376 - 3.31e-21   11513.051 - 2.69e-21   11660.982 - 5.52e-22
+PMB+F+I+G4        -5712.794   11505.589 - 1.09e-21   11515.264 - 8.89e-22   11663.196 - 1.83e-22
+MTZOA+G4          -5774.260   11588.521 - 1.07e-39   11590.861 - 3.42e-38   11667.324 - 2.32e-23
+Q.YEAST+G4        -5775.490   11590.979 - 3.14e-40   11593.319 - 9.99e-39   11669.783 - 6.78e-24
+BLOSUM62+G4       -5776.590   11593.179 - 1.04e-40   11595.519 - 3.33e-39   11671.983 - 2.26e-24
+VT+G4             -5777.159   11594.319 -  5.9e-41   11596.659 - 1.88e-39   11673.122 - 1.28e-24
+MTZOA+I+G4        -5774.346   11590.693 - 3.62e-40   11593.274 - 1.02e-38   11673.436 - 1.09e-24
+MTMET+F+G4        -5721.681   11521.362 - 4.11e-25   11530.538 - 4.29e-25   11675.028 - 4.92e-25
+Q.YEAST+I+G4      -5775.574   11593.147 - 1.06e-40   11595.728 -    3e-39   11675.891 -  3.2e-25
+BLOSUM62+I+G4     -5776.617   11595.234 - 3.74e-41   11597.815 - 1.06e-39   11677.977 - 1.13e-25
+VT+I+G4           -5777.159   11596.318 - 2.17e-41   11598.899 - 6.14e-40   11679.062 - 6.55e-26
+MTMET+F+I+G4      -5721.714   11523.428 - 1.46e-25   11533.103 - 1.19e-25   11681.034 - 2.44e-26
+CPREV+G4          -5781.761   11603.523 - 5.92e-43   11605.862 - 1.89e-41   11682.326 - 1.28e-26
+DCMUT+F+G4        -5726.673   11531.346 - 2.79e-27   11540.522 - 2.91e-27   11685.013 - 3.34e-27
+DAYHOFF+F+G4      -5726.765   11531.530 - 2.54e-27   11540.706 - 2.66e-27   11685.196 - 3.05e-27
+CPREV+I+G4        -5781.756   11605.513 - 2.19e-43   11608.094 - 6.19e-42   11688.256 -  6.6e-28
+DCMUT+F+I+G4      -5726.712   11533.425 - 9.87e-28   11543.100 - 8.03e-28   11691.031 - 1.65e-28
+DAYHOFF+F+I+G4    -5726.800   11533.600 - 9.04e-28   11543.276 - 7.35e-28   11691.207 - 1.51e-28
+Q.PLANT+G4        -5787.734   11615.468 - 1.51e-45   11617.808 - 4.81e-44   11694.272 - 3.26e-29
+WAG+G4            -5790.417   11620.834 - 1.03e-46   11623.174 - 3.29e-45   11699.638 - 2.23e-30
+Q.PLANT+I+G4      -5787.805   11617.610 - 5.17e-46   11620.191 - 1.46e-44   11700.354 - 1.56e-30
+WAG+I+G4          -5790.515   11623.030 - 3.44e-47   11625.611 - 9.72e-46   11705.774 - 1.04e-31
+JTT+G4            -5795.380   11630.761 - 7.21e-49   11633.101 -  2.3e-47   11709.564 - 1.56e-32
+JTTDCMUT+G4       -5797.616   11635.232 - 7.71e-50   11637.572 - 2.46e-48   11714.035 - 1.67e-33
+JTT+I+G4          -5795.465   11632.929 - 2.44e-49   11635.510 - 6.89e-48   11715.673 - 7.35e-34
+JTTDCMUT+I+G4     -5797.627   11637.255 -  2.8e-50   11639.836 - 7.92e-49   11719.998 - 8.45e-35
+Q.MAMMAL+F+G4     -5749.802   11577.603 - 2.52e-37   11586.780 - 2.63e-37   11731.270 - 3.01e-37
+Q.MAMMAL+F+I+G4   -5749.905   11579.810 - 8.35e-38   11589.486 - 6.79e-38   11737.417 - 1.39e-38
+RTREV+G4          -5810.409   11660.818 - 2.14e-55   11663.158 - 6.83e-54   11739.621 - 4.63e-39
+RTREV+I+G4        -5810.412   11662.823 - 7.86e-56   11665.404 - 2.22e-54   11745.567 - 2.37e-40
+MTART+F+G4        -5762.186   11602.373 - 1.05e-42   11611.549 -  1.1e-42   11756.039 - 1.26e-42
+MTART+F+I+G4      -5762.292   11604.585 - 3.48e-43   11614.260 - 2.83e-43   11762.192 - 5.82e-44
+MTREV+F+G4        -5767.543   11613.086 - 4.97e-45   11622.262 - 5.18e-45   11766.753 - 5.95e-45
+MTREV+F+I+G4      -5767.589   11615.178 - 1.74e-45   11624.854 - 1.42e-45   11772.785 - 2.91e-46
+LG+I              -5829.079   11698.157 - 1.67e-63   11700.497 - 5.33e-62   11776.960 - 3.61e-47
+Q.BIRD+F+G4       -5780.093   11638.186 - 1.76e-50   11647.362 - 1.84e-50   11791.852 - 2.11e-50
+Q.BIRD+F+I+G4     -5780.224   11640.447 - 5.68e-51   11650.123 - 4.62e-51   11798.054 - 9.49e-52
+Q.MAMMAL+G4       -5840.189   11720.377 -  2.5e-68   11722.717 - 7.97e-67   11799.181 -  5.4e-52
+Q.MAMMAL+I+G4     -5840.189   11722.379 - 9.19e-69   11724.960 -  2.6e-67   11805.122 - 2.77e-53
+MTMET+G4          -5844.594   11729.188 - 3.05e-70   11731.528 - 9.73e-69   11807.991 -  6.6e-54
+MTMET+I+G4        -5844.629   11731.257 - 1.08e-70   11733.838 - 3.06e-69   11814.001 - 3.27e-55
+FLU+F+G4          -5798.296   11674.592 - 2.19e-58   11683.768 - 2.29e-58   11828.258 - 2.62e-58
+FLU+F+I+G4        -5798.298   11676.597 - 8.03e-59   11686.273 - 6.53e-59   11834.204 - 1.34e-59
+MTVER+F+G4        -5802.254   11682.508 - 4.18e-60   11691.684 - 4.37e-60   11836.174 - 5.01e-60
+MTVER+F+I+G4      -5802.273   11684.545 - 1.51e-60   11694.221 - 1.23e-60   11842.152 - 2.52e-61
+Q.BIRD+G4         -5863.953   11767.906 - 1.19e-78   11770.246 - 3.81e-77   11846.710 - 2.58e-62
+HIVB+F+G4         -5808.368   11694.737 - 9.24e-63   11703.913 - 9.65e-63   11848.403 - 1.11e-62
+MTINV+G4          -5866.816   11773.631 - 6.82e-80   11775.971 - 2.17e-78   11852.434 - 1.47e-63
+Q.BIRD+I+G4       -5863.972   11769.943 - 4.31e-79   11772.524 - 1.22e-77   11852.687 -  1.3e-63
+HIVB+F+I+G4       -5808.361   11696.722 - 3.43e-63   11706.397 - 2.79e-63   11854.329 - 5.72e-64
+MTINV+I+G4        -5866.832   11775.664 - 2.47e-80   11778.245 - 6.97e-79   11858.408 - 7.44e-65
+DCMUT+G4          -5869.921   11779.841 - 3.06e-81   11782.181 - 9.75e-80   11858.644 - 6.61e-65
+DAYHOFF+G4        -5870.102   11780.203 - 2.55e-81   11782.543 - 8.13e-80   11859.007 - 5.51e-65
+MTART+G4          -5871.126   11782.252 - 9.16e-82   11784.592 - 2.92e-80   11861.055 - 1.98e-65
+LG                -5874.134   11786.267 - 1.23e-82   11788.379 -  4.4e-81   11861.131 - 1.91e-65
+DCMUT+I+G4        -5869.856   11781.712 -  1.2e-81   11784.293 - 3.39e-80   11864.456 - 3.62e-66
+DAYHOFF+I+G4      -5870.046   11782.091 - 9.93e-82   11784.672 -  2.8e-80   11864.835 - 2.99e-66
+MTART+I+G4        -5871.240   11784.479 - 3.01e-82   11787.060 -  8.5e-81   11867.223 - 9.06e-67
+HIVB+G4           -5909.358   11858.715 - 2.28e-98   11861.055 - 7.27e-97   11937.518 - 4.93e-82
+MTREV+G4          -5911.488   11862.975 - 2.71e-99   11865.315 - 8.64e-98   11941.779 - 5.86e-83
+HIVB+I+G4         -5909.338   11860.675 - 8.56e-99   11863.256 - 2.42e-97   11943.419 - 2.58e-83
+MTMAM+F+G4        -5857.023   11792.045 - 6.85e-84   11801.221 - 7.15e-84   11945.712 -  8.2e-84
+MTREV+I+G4        -5911.558   11865.117 - 9.29e-100   11867.698 - 2.63e-98   11947.860 -  2.8e-84
+MTMAM+F+I+G4      -5857.032   11794.065 - 2.49e-84   11803.740 - 2.03e-84   11951.672 - 4.16e-85
+FLU+G4            -5916.681   11873.363 - 1.51e-101   11875.703 - 4.8e-100   11952.166 - 3.25e-85
+FLU+I+G4          -5916.682   11875.363 - 5.54e-102   11877.944 - 1.56e-100   11958.107 - 1.67e-86
+FLAVI+F+G4        -5877.836   11833.672 - 6.26e-93   11842.849 - 6.53e-93   11987.339 - 7.49e-93
+FLAVI+F+I+G4      -5877.835   11835.671 -  2.3e-93   11845.346 - 1.87e-93   11993.278 - 3.85e-94
+MTVER+G4          -5942.956   11925.912 - 5.84e-113   11928.252 - 1.86e-111   12004.716 - 1.26e-96
+MTVER+I+G4        -5942.978   11927.957 - 2.1e-113   11930.538 - 5.94e-112   12010.700 - 6.33e-98
+FLAVI+G4          -5959.530   11959.061 - 3.7e-120   11961.401 - 1.18e-118   12037.864 -   8e-104
+FLAVI+I+G4        -5959.539   11961.078 - 1.35e-120   11963.659 - 3.81e-119   12043.822 - 4.07e-105
+HIVW+F+G4         -5938.336   11954.671 - 3.32e-119   11963.848 - 3.47e-119   12108.338 - 3.98e-119
+MTMAM+G4          -5997.670   12035.340 - 1.01e-136   12037.680 - 3.22e-135   12114.144 - 2.18e-120
+HIVW+F+I+G4       -5938.332   11956.664 - 1.23e-119   11966.340 - 9.98e-120   12114.271 - 2.05e-120
+MTMAM+I+G4        -5997.679   12037.358 - 3.68e-137   12039.939 - 1.04e-135   12120.102 - 1.11e-121
+HIVW+G4           -6140.023   12320.046 - 1.52e-198   12322.386 - 4.84e-197   12398.850 - 3.28e-182
+HIVW+I+G4         -6140.011   12322.023 - 5.65e-199   12324.604 - 1.6e-197   12404.766 - 1.7e-183
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+F+G4
+
+State frequencies: (empirical counts from alignment)
+
+  pi(A) = 0.0682
+  pi(R) = 0.0298
+  pi(N) = 0.0340
+  pi(D) = 0.0308
+  pi(C) = 0.0327
+  pi(Q) = 0.0313
+  pi(E) = 0.0288
+  pi(G) = 0.0566
+  pi(H) = 0.0273
+  pi(I) = 0.0803
+  pi(L) = 0.1224
+  pi(K) = 0.0327
+  pi(M) = 0.0214
+  pi(F) = 0.0672
+  pi(P) = 0.0475
+  pi(S) = 0.0743
+  pi(T) = 0.0591
+  pi(W) = 0.0303
+  pi(Y) = 0.0426
+  pi(V) = 0.0827
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.0194
+
+ Category  Relative_rate  Proportion
+  1         0.1408         0.2500
+  2         0.4825         0.2500
+  3         1.0031         0.2500
+  4         2.3735         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -5665.3446 (s.e. 136.0492)
+Unconstrained log-likelihood (without tree): -2185.2538
+Number of free parameters (#branches + #model parameters): 39
+Akaike information criterion (AIC) score: 11408.6892
+Corrected Akaike information criterion (AICc) score: 11417.8656
+Bayesian information criterion (BIC) score: 11562.3558
+
+Total tree length (sum of branch lengths): 6.6844
+Sum of internal branch lengths: 3.9068 (58.4462% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'CHOL_REF_0045' is drawn at root
+Numbers in parentheses are SH-aLRT support (%) / ultrafast bootstrap support (%)
+
++--CHOL_REF_0045
+|
++**CHOL_REF_0050
+|
+|        +--CHOL_REF_0056
+|     +--| (96.4/96)
+|     |  +--MP000024_RECONCILED
+|  +--| (43.2/37)
+|  |  |     +--CHOL_REF_0085
+|  |  |  +--| (57.2/50)
+|  |  |  |  |                                          +---CHOL_REF_0123
+|  |  |  |  |                                      +---| (93.2/90)
+|  |  |  |  |                                      |   +-----MP000027_RECONCILED
+|  |  |  |  +--------------------------------------| (100/100)
+|  |  |  |                                         +------------CTRL_Q9C0D9
+|  |  +--| (100/69)
+|  |     |      +-----CTRL_Q8WUD6
+|  |     +------| (100/100)
+|  |            +--CTRL_Q9Y6K0
++--| (99.9/100)
+   +--CHOL_REF_0091
+
+Tree in newick format:
+
+(CHOL_REF_0045:0.0027305825,CHOL_REF_0050:0.0000013349,(((CHOL_REF_0056:0.1251599392,MP000024_RECONCILED:0.2064083093)96.4/96:0.0753907503,((CHOL_REF_0085:0.2230098285,((CHOL_REF_0123:0.2833083420,MP000027_RECONCILED:0.3898162588)93.2/90:0.3125736122,CTRL_Q9C0D9:0.8506897407)100/100:2.5438407500)57.2/50:0.1303869621,(CTRL_Q8WUD6:0.3961490122,CTRL_Q9Y6K0:0.2253608651)100/100:0.4869812971)100/69:0.2194271558)43.2/37:0.0142769925,CHOL_REF_0091:0.0749782155)99.9/100:0.1238913714);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -5665.345543
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--CHOL_REF_0045
+|
++--CHOL_REF_0050
+|
+|        +--CHOL_REF_0056
+|     +--| (96)
+|     |  +--MP000024_RECONCILED
+|  +--| (37)
+|  |  |     +--CHOL_REF_0085
+|  |  |  +--| (50)
+|  |  |  |  |                                          +---CHOL_REF_0123
+|  |  |  |  |                                      +---| (90)
+|  |  |  |  |                                      |   +-----MP000027_RECONCILED
+|  |  |  |  +--------------------------------------| (100)
+|  |  |  |                                         +------------CTRL_Q9C0D9
+|  |  +--| (69)
+|  |     |      +-----CTRL_Q8WUD6
+|  |     +------| (100)
+|  |            +--CTRL_Q9Y6K0
++--| (100)
+   +--CHOL_REF_0091
+
+
+Consensus tree in newick format: 
+
+(CHOL_REF_0045:0.0027298711,CHOL_REF_0050:0.0000022880,(((CHOL_REF_0056:0.1251451627,MP000024_RECONCILED:0.2063578195)96:0.0753766712,((CHOL_REF_0085:0.2195688263,((CHOL_REF_0123:0.2832889249,MP000027_RECONCILED:0.3897685637)90:0.3118886523,CTRL_Q9C0D9:0.8511469809)100:2.5446292556)50:0.1330284853,(CTRL_Q8WUD6:0.3960571045,CTRL_Q9Y6K0:0.2253579712)100:0.4868726390)69:0.2195481953)37:0.0142856905,CHOL_REF_0091:0.0749526860)100:0.1238950807);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t selected/Phosphotransferase_Full_70.treefile -m "LG+F+G4{1.01945}" --length 380
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s Step47C/inputs/Phosphotransferase_Full_70.faa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s Step47C/inputs/Phosphotransferase_Full_70.faa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Tue Dec 29 12:05:02 2026
+Total CPU time used: 106.392372 seconds (0h:1m:46s)
+Total wall-clock time used: 62.65294346 seconds (0h:1m:2s)
+

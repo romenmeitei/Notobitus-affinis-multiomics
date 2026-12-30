@@ -1,0 +1,374 @@
+mode	background	grouping	rule	class	subclass	n	area	pct_mode	pct_lipid	pct_original
+POS	All	Individual	largest	Fatty Acyls	Fatty acid esters	2	8879.6286	0.2408465308	0.8605901325	0.2408465307
+POS	All	Individual	largest	Fatty Acyls	Fatty acids and conjugates	2	11738.5688	0.318390971	1.13767106	0.318390971
+POS	All	Individual	largest	Fatty Acyls	Fatty amides	28	846522.4143	22.9606435	82.04271479	22.9606435
+POS	All	Individual	largest	Glycerolipids	Monoradylglycerols	2	38663.58	1.048691283	3.747171975	1.048691283
+POS	All	Individual	largest	Glycerophospholipids	Glycerophosphocholines	2	6322.8135	0.1714967782	0.6127903714	0.1714967782
+POS	All	Individual	largest	Steroids and steroid derivatives	Unassigned	1	6385.458	0.1731959157	0.6188617107	0.1731959157
+POS	All	Individual	largest	Unassigned	Unassigned	4	113294.4638	3.072941425	10.98019996	3.072941425
+NEG	All	Individual	largest	Fatty Acyls	Fatty acids and conjugates	2	10105.219	0.8554969862	23.99649814	0.8554969862
+NEG	All	Individual	largest	Fatty Acyls	Unassigned	1	1448.9326	0.1226650776	3.44072785	0.1226650776
+NEG	All	Individual	largest	Glycerophospholipids	Glycerophosphocholines	1	942.22205	0.07976750668	2.23746063	0.07976750668
+NEG	All	Individual	largest	Glycerophospholipids	Glycerophosphoethanolamines	1	13938.497	1.180018184	33.09924479	1.180018184
+NEG	All	Individual	largest	Unassigned	Unassigned	1	15676.353	1.327143207	37.22606859	1.327143207
+POS	Flag14	Individual	largest	Fatty Acyls	Fatty acid esters	2	8879.6286	0.3313659331	1.521852894	0.2408465307
+POS	Flag14	Individual	largest	Fatty Acyls	Fatty acids and conjugates	1	7469.0312	0.2787259022	1.280094839	0.2025862042
+POS	Flag14	Individual	largest	Fatty Acyls	Fatty amides	23	402459.8558	15.01881347	68.97638672	10.91611647
+POS	Flag14	Individual	largest	Glycerolipids	Monoradylglycerols	2	38663.58	1.442829857	6.62643493	1.048691283
+POS	Flag14	Individual	largest	Glycerophospholipids	Glycerophosphocholines	2	6322.8135	0.2359518725	1.083648028	0.1714967782
+POS	Flag14	Individual	largest	Steroids and steroid derivatives	Unassigned	1	6385.458	0.2382896114	1.094384481	0.1731959157
+POS	Flag14	Individual	largest	Unassigned	Unassigned	4	113294.4638	4.227871165	19.4171981	3.072941425
+NEG	Flag14	Individual	largest	Fatty Acyls	Fatty acids and conjugates	2	10105.219	0.8554969862	23.99649814	0.8554969862
+NEG	Flag14	Individual	largest	Fatty Acyls	Unassigned	1	1448.9326	0.1226650776	3.44072785	0.1226650776
+NEG	Flag14	Individual	largest	Glycerophospholipids	Glycerophosphocholines	1	942.22205	0.07976750668	2.23746063	0.07976750668
+NEG	Flag14	Individual	largest	Glycerophospholipids	Glycerophosphoethanolamines	1	13938.497	1.180018184	33.09924479	1.180018184
+NEG	Flag14	Individual	largest	Unassigned	Unassigned	1	15676.353	1.327143207	37.22606859	1.327143207
+POS	Focus8	Individual	largest	Fatty Acyls	Fatty acid esters	2	8879.6286	0.2915087156	0.8605901325	0.2408465307
+POS	Focus8	Individual	largest	Fatty Acyls	Fatty acids and conjugates	2	11738.5688	0.3853646665	1.13767106	0.318390971
+POS	Focus8	Individual	largest	Fatty Acyls	Fatty amides	28	846522.4143	27.79042602	82.04271479	22.9606435
+POS	Focus8	Individual	largest	Glycerolipids	Monoradylglycerols	2	38663.58	1.269284004	3.747171975	1.048691283
+POS	Focus8	Individual	largest	Glycerophospholipids	Glycerophosphocholines	2	6322.8135	0.2075712088	0.6127903714	0.1714967782
+POS	Focus8	Individual	largest	Steroids and steroid derivatives	Unassigned	1	6385.458	0.2096277608	0.6188617107	0.1731959157
+POS	Focus8	Individual	largest	Unassigned	Unassigned	4	113294.4638	3.719336147	10.98019996	3.072941425
+NEG	Focus8	Individual	largest	Fatty Acyls	Fatty acids and conjugates	2	10105.219	1.00960615	23.99649814	0.8554969862
+NEG	Focus8	Individual	largest	Fatty Acyls	Unassigned	1	1448.9326	0.1447619556	3.44072785	0.1226650776
+NEG	Focus8	Individual	largest	Glycerophospholipids	Glycerophosphocholines	1	942.22205	0.09413681948	2.23746063	0.07976750668
+NEG	Focus8	Individual	largest	Glycerophospholipids	Glycerophosphoethanolamines	1	13938.497	1.392586573	33.09924479	1.180018184
+NEG	Focus8	Individual	largest	Unassigned	Unassigned	1	15676.353	1.566214686	37.22606859	1.327143207
+POS	Persistent	Individual	largest	Fatty Acyls	Fatty acid esters	2	8879.6286	0.4939181521	2.315653007	0.2408465307
+POS	Persistent	Individual	largest	Fatty Acyls	Fatty amides	20	295999.5157	16.46460009	77.19153576	8.028540346
+POS	Persistent	Individual	largest	Glycerolipids	Monoradylglycerols	1	25607.695	1.424395767	6.67804236	0.6945700974
+POS	Persistent	Individual	largest	Glycerophospholipids	Glycerophosphocholines	2	6322.8135	0.3516985339	1.64888001	0.1714967782
+POS	Persistent	Individual	largest	Steroids and steroid derivatives	Unassigned	1	6385.458	0.3551830552	1.665216608	0.1731959157
+POS	Persistent	Individual	largest	Unassigned	Unassigned	3	40265.9938	2.239745168	10.50067225	1.09215434
+NEG	Persistent	Individual	largest	Glycerophospholipids	Glycerophosphocholines	1	942.22205	0.2452790015	3.083482765	0.07976750668
+NEG	Persistent	Individual	largest	Glycerophospholipids	Glycerophosphoethanolamines	1	13938.497	3.62846595	45.61463539	1.180018184
+NEG	Persistent	Individual	largest	Unassigned	Unassigned	1	15676.353	4.080864177	51.30188185	1.327143207
+POS	Union	Individual	largest	Fatty Acyls	Fatty acid esters	2	8879.6286	0.6737821425	2.673012229	0.2408465307
+POS	Union	Individual	largest	Fatty Acyls	Fatty amides	19	244733.9957	18.57030326	73.67165822	6.63804045
+POS	Union	Individual	largest	Glycerolipids	Monoradylglycerols	1	25607.695	1.943100143	7.708619918	0.6945700974
+POS	Union	Individual	largest	Glycerophospholipids	Glycerophosphocholines	2	6322.8135	0.4797721863	1.90334062	0.1714967782
+POS	Union	Individual	largest	Steroids and steroid derivatives	Unassigned	1	6385.458	0.4845256222	1.922198336	0.1731959157
+POS	Union	Individual	largest	Unassigned	Unassigned	3	40265.9938	3.055365128	12.12117068	1.09215434
+NEG	Union	Individual	largest	Glycerophospholipids	Glycerophosphocholines	1	942.22205	0.2452790015	3.083482765	0.07976750668
+NEG	Union	Individual	largest	Glycerophospholipids	Glycerophosphoethanolamines	1	13938.497	3.62846595	45.61463539	1.180018184
+NEG	Union	Individual	largest	Unassigned	Unassigned	1	15676.353	4.080864177	51.30188185	1.327143207
+POS	All	Reviewed	largest	Fatty Acyls	Fatty acid esters	2	8879.6286	0.2449466634	0.9055842555	0.2408465307
+POS	All	Reviewed	largest	Fatty Acyls	Fatty acids and conjugates	2	11738.5688	0.3238112076	1.197151769	0.318390971
+POS	All	Reviewed	largest	Fatty Acyls	Fatty amides	27	795256.8943	21.93735026	81.10385636	21.5701436
+POS	All	Reviewed	largest	Glycerolipids	Monoradylglycerols	2	38663.58	1.066544035	3.943084884	1.048691283
+POS	All	Reviewed	largest	Glycerophospholipids	Glycerophosphocholines	2	6322.8135	0.1744163117	0.6448288114	0.1714967782
+POS	All	Reviewed	largest	Steroids and steroid derivatives	Unassigned	1	6385.458	0.1761443751	0.6512175778	0.1731959157
+POS	All	Reviewed	largest	Unassigned	Unassigned	4	113294.4638	3.125254685	11.55427634	3.072941425
+NEG	All	Reviewed	largest	Fatty Acyls	Fatty acids and conjugates	2	10105.219	0.8575611289	23.99649814	0.8554969862
+NEG	All	Reviewed	largest	Fatty Acyls	Unassigned	1	1448.9326	0.1229610438	3.44072785	0.1226650776
+NEG	All	Reviewed	largest	Glycerophospholipids	Glycerophosphocholines	1	942.22205	0.07995996968	2.23746063	0.07976750668
+NEG	All	Reviewed	largest	Glycerophospholipids	Glycerophosphoethanolamines	1	13938.497	1.182865332	33.09924479	1.180018184
+NEG	All	Reviewed	largest	Unassigned	Unassigned	1	15676.353	1.330345337	37.22606859	1.327143207
+POS	All	Reviewed	consensus	Fatty Acyls	Fatty acid esters	2	8879.6286	0.2449466634	0.9055842555	0.2408465307
+POS	All	Reviewed	consensus	Fatty Acyls	Fatty acids and conjugates	2	11738.5688	0.3238112076	1.197151769	0.318390971
+POS	All	Reviewed	consensus	Fatty Acyls	Fatty amides	27	795256.8943	21.93735026	81.10385636	21.5701436
+POS	All	Reviewed	consensus	Glycerolipids	Monoradylglycerols	2	38663.58	1.066544035	3.943084884	1.048691283
+POS	All	Reviewed	consensus	Glycerophospholipids	Glycerophosphocholines	2	6322.8135	0.1744163117	0.6448288114	0.1714967782
+POS	All	Reviewed	consensus	Steroids and steroid derivatives	Unassigned	1	6385.458	0.1761443751	0.6512175778	0.1731959157
+POS	All	Reviewed	consensus	Unassigned	Unassigned	4	113294.4638	3.125254685	11.55427634	3.072941425
+NEG	All	Reviewed	consensus	Fatty Acyls	Fatty acids and conjugates	2	10105.219	0.8575611289	23.99649814	0.8554969862
+NEG	All	Reviewed	consensus	Fatty Acyls	Unassigned	1	1448.9326	0.1229610438	3.44072785	0.1226650776
+NEG	All	Reviewed	consensus	Glycerophospholipids	Glycerophosphocholines	1	942.22205	0.07995996968	2.23746063	0.07976750668
+NEG	All	Reviewed	consensus	Glycerophospholipids	Glycerophosphoethanolamines	1	13938.497	1.182865332	33.09924479	1.180018184
+NEG	All	Reviewed	consensus	Unassigned	Unassigned	1	15676.353	1.330345337	37.22606859	1.327143207
+POS	Flag14	Reviewed	largest	Fatty Acyls	Fatty acid esters	2	8879.6286	0.3326629732	1.521852894	0.2408465307
+POS	Flag14	Reviewed	largest	Fatty Acyls	Fatty acids and conjugates	1	7469.0312	0.2798168975	1.280094839	0.2025862042
+POS	Flag14	Reviewed	largest	Fatty Acyls	Fatty amides	23	402459.8558	15.07760046	68.97638672	10.91611647
+POS	Flag14	Reviewed	largest	Glycerolipids	Monoradylglycerols	2	38663.58	1.448477415	6.62643493	1.048691283
+POS	Flag14	Reviewed	largest	Glycerophospholipids	Glycerophosphocholines	2	6322.8135	0.2368754407	1.083648028	0.1714967782
+POS	Flag14	Reviewed	largest	Steroids and steroid derivatives	Unassigned	1	6385.458	0.23922233	1.094384481	0.1731959157
+POS	Flag14	Reviewed	largest	Unassigned	Unassigned	4	113294.4638	4.244419995	19.4171981	3.072941425
+NEG	Flag14	Reviewed	largest	Fatty Acyls	Fatty acids and conjugates	2	10105.219	0.8575611289	23.99649814	0.8554969862
+NEG	Flag14	Reviewed	largest	Fatty Acyls	Unassigned	1	1448.9326	0.1229610438	3.44072785	0.1226650776
+NEG	Flag14	Reviewed	largest	Glycerophospholipids	Glycerophosphocholines	1	942.22205	0.07995996968	2.23746063	0.07976750668
+NEG	Flag14	Reviewed	largest	Glycerophospholipids	Glycerophosphoethanolamines	1	13938.497	1.182865332	33.09924479	1.180018184
+NEG	Flag14	Reviewed	largest	Unassigned	Unassigned	1	15676.353	1.330345337	37.22606859	1.327143207
+POS	Flag14	Reviewed	consensus	Fatty Acyls	Fatty acid esters	2	8879.6286	0.3326629732	1.521852894	0.2408465307
+POS	Flag14	Reviewed	consensus	Fatty Acyls	Fatty acids and conjugates	1	7469.0312	0.2798168975	1.280094839	0.2025862042
+POS	Flag14	Reviewed	consensus	Fatty Acyls	Fatty amides	23	402459.8558	15.07760046	68.97638672	10.91611647
+POS	Flag14	Reviewed	consensus	Glycerolipids	Monoradylglycerols	2	38663.58	1.448477415	6.62643493	1.048691283
+POS	Flag14	Reviewed	consensus	Glycerophospholipids	Glycerophosphocholines	2	6322.8135	0.2368754407	1.083648028	0.1714967782
+POS	Flag14	Reviewed	consensus	Steroids and steroid derivatives	Unassigned	1	6385.458	0.23922233	1.094384481	0.1731959157
+POS	Flag14	Reviewed	consensus	Unassigned	Unassigned	4	113294.4638	4.244419995	19.4171981	3.072941425
+NEG	Flag14	Reviewed	consensus	Fatty Acyls	Fatty acids and conjugates	2	10105.219	0.8575611289	23.99649814	0.8554969862
+NEG	Flag14	Reviewed	consensus	Fatty Acyls	Unassigned	1	1448.9326	0.1229610438	3.44072785	0.1226650776
+NEG	Flag14	Reviewed	consensus	Glycerophospholipids	Glycerophosphocholines	1	942.22205	0.07995996968	2.23746063	0.07976750668
+NEG	Flag14	Reviewed	consensus	Glycerophospholipids	Glycerophosphoethanolamines	1	13938.497	1.182865332	33.09924479	1.180018184
+NEG	Flag14	Reviewed	consensus	Unassigned	Unassigned	1	15676.353	1.330345337	37.22606859	1.327143207
+POS	Focus8	Reviewed	largest	Fatty Acyls	Fatty acid esters	2	8879.6286	0.2975367842	0.9055842555	0.2408465307
+POS	Focus8	Reviewed	largest	Fatty Acyls	Fatty acids and conjugates	2	11738.5688	0.3933335694	1.197151769	0.318390971
+POS	Focus8	Reviewed	largest	Fatty Acyls	Fatty amides	27	795256.8943	26.64730583	81.10385636	21.5701436
+POS	Focus8	Reviewed	largest	Glycerolipids	Monoradylglycerols	2	38663.58	1.295531354	3.943084884	1.048691283
+POS	Focus8	Reviewed	largest	Glycerophospholipids	Glycerophosphocholines	2	6322.8135	0.2118635453	0.6448288114	0.1714967782
+POS	Focus8	Reviewed	largest	Steroids and steroid derivatives	Unassigned	1	6385.458	0.2139626244	0.6512175778	0.1731959157
+POS	Focus8	Reviewed	largest	Unassigned	Unassigned	4	113294.4638	3.796247788	11.55427634	3.072941425
+NEG	Focus8	Reviewed	largest	Fatty Acyls	Fatty acids and conjugates	2	10105.219	1.012482194	23.99649814	0.8554969862
+NEG	Focus8	Reviewed	largest	Fatty Acyls	Unassigned	1	1448.9326	0.145174336	3.44072785	0.1226650776
+NEG	Focus8	Reviewed	largest	Glycerophospholipids	Glycerophosphocholines	1	942.22205	0.09440498508	2.23746063	0.07976750668
+NEG	Focus8	Reviewed	largest	Glycerophospholipids	Glycerophosphoethanolamines	1	13938.497	1.396553606	33.09924479	1.180018184
+NEG	Focus8	Reviewed	largest	Unassigned	Unassigned	1	15676.353	1.570676329	37.22606859	1.327143207
+POS	Focus8	Reviewed	consensus	Fatty Acyls	Fatty acid esters	2	8879.6286	0.2975367842	0.9055842555	0.2408465307
+POS	Focus8	Reviewed	consensus	Fatty Acyls	Fatty acids and conjugates	2	11738.5688	0.3933335694	1.197151769	0.318390971
+POS	Focus8	Reviewed	consensus	Fatty Acyls	Fatty amides	27	795256.8943	26.64730583	81.10385636	21.5701436
+POS	Focus8	Reviewed	consensus	Glycerolipids	Monoradylglycerols	2	38663.58	1.295531354	3.943084884	1.048691283
+POS	Focus8	Reviewed	consensus	Glycerophospholipids	Glycerophosphocholines	2	6322.8135	0.2118635453	0.6448288114	0.1714967782
+POS	Focus8	Reviewed	consensus	Steroids and steroid derivatives	Unassigned	1	6385.458	0.2139626244	0.6512175778	0.1731959157
+POS	Focus8	Reviewed	consensus	Unassigned	Unassigned	4	113294.4638	3.796247788	11.55427634	3.072941425
+NEG	Focus8	Reviewed	consensus	Fatty Acyls	Fatty acids and conjugates	2	10105.219	1.012482194	23.99649814	0.8554969862
+NEG	Focus8	Reviewed	consensus	Fatty Acyls	Unassigned	1	1448.9326	0.145174336	3.44072785	0.1226650776
+NEG	Focus8	Reviewed	consensus	Glycerophospholipids	Glycerophosphocholines	1	942.22205	0.09440498508	2.23746063	0.07976750668
+NEG	Focus8	Reviewed	consensus	Glycerophospholipids	Glycerophosphoethanolamines	1	13938.497	1.396553606	33.09924479	1.180018184
+NEG	Focus8	Reviewed	consensus	Unassigned	Unassigned	1	15676.353	1.570676329	37.22606859	1.327143207
+POS	Persistent	Reviewed	largest	Fatty Acyls	Fatty acid esters	2	8879.6286	0.5114757883	2.673012229	0.2408465307
+POS	Persistent	Reviewed	largest	Fatty Acyls	Fatty amides	19	244733.9957	14.09693119	73.67165822	6.63804045
+POS	Persistent	Reviewed	largest	Glycerolipids	Monoradylglycerols	1	25607.695	1.475029709	7.708619918	0.6945700974
+POS	Persistent	Reviewed	largest	Glycerophospholipids	Glycerophosphocholines	2	6322.8135	0.3642005949	1.90334062	0.1714967782
+POS	Persistent	Reviewed	largest	Steroids and steroid derivatives	Unassigned	1	6385.458	0.3678089829	1.922198336	0.1731959157
+POS	Persistent	Reviewed	largest	Unassigned	Unassigned	3	40265.9938	2.319362875	12.12117068	1.09215434
+NEG	Persistent	Reviewed	largest	Glycerophospholipids	Glycerophosphocholines	1	942.22205	0.2471079255	3.083482765	0.07976750668
+NEG	Persistent	Reviewed	largest	Glycerophospholipids	Glycerophosphoethanolamines	1	13938.497	3.655521623	45.61463539	1.180018184
+NEG	Persistent	Reviewed	largest	Unassigned	Unassigned	1	15676.353	4.111293159	51.30188185	1.327143207
+POS	Persistent	Reviewed	consensus	Fatty Acyls	Fatty acid esters	2	8879.6286	0.5114757883	2.673012229	0.2408465307
+POS	Persistent	Reviewed	consensus	Fatty Acyls	Fatty amides	19	244733.9957	14.09693119	73.67165822	6.63804045
+POS	Persistent	Reviewed	consensus	Glycerolipids	Monoradylglycerols	1	25607.695	1.475029709	7.708619918	0.6945700974
+POS	Persistent	Reviewed	consensus	Glycerophospholipids	Glycerophosphocholines	2	6322.8135	0.3642005949	1.90334062	0.1714967782
+POS	Persistent	Reviewed	consensus	Steroids and steroid derivatives	Unassigned	1	6385.458	0.3678089829	1.922198336	0.1731959157
+POS	Persistent	Reviewed	consensus	Unassigned	Unassigned	3	40265.9938	2.319362875	12.12117068	1.09215434
+NEG	Persistent	Reviewed	consensus	Glycerophospholipids	Glycerophosphocholines	1	942.22205	0.2471079255	3.083482765	0.07976750668
+NEG	Persistent	Reviewed	consensus	Glycerophospholipids	Glycerophosphoethanolamines	1	13938.497	3.655521623	45.61463539	1.180018184
+NEG	Persistent	Reviewed	consensus	Unassigned	Unassigned	1	15676.353	4.111293159	51.30188185	1.327143207
+POS	Union	Reviewed	largest	Fatty Acyls	Fatty acid esters	2	8879.6286	0.6791665369	2.673012229	0.2408465307
+POS	Union	Reviewed	largest	Fatty Acyls	Fatty amides	19	244733.9957	18.71870411	73.67165822	6.63804045
+POS	Union	Reviewed	largest	Glycerolipids	Monoradylglycerols	1	25607.695	1.958628037	7.708619918	0.6945700974
+POS	Union	Reviewed	largest	Glycerophospholipids	Glycerophosphocholines	2	6322.8135	0.4836061892	1.90334062	0.1714967782
+POS	Union	Reviewed	largest	Steroids and steroid derivatives	Unassigned	1	6385.458	0.4883976112	1.922198336	0.1731959157
+POS	Union	Reviewed	largest	Unassigned	Unassigned	3	40265.9938	3.079781464	12.12117068	1.09215434
+NEG	Union	Reviewed	largest	Glycerophospholipids	Glycerophosphocholines	1	942.22205	0.2471079255	3.083482765	0.07976750668
+NEG	Union	Reviewed	largest	Glycerophospholipids	Glycerophosphoethanolamines	1	13938.497	3.655521623	45.61463539	1.180018184
+NEG	Union	Reviewed	largest	Unassigned	Unassigned	1	15676.353	4.111293159	51.30188185	1.327143207
+POS	Union	Reviewed	consensus	Fatty Acyls	Fatty acid esters	2	8879.6286	0.6791665369	2.673012229	0.2408465307
+POS	Union	Reviewed	consensus	Fatty Acyls	Fatty amides	19	244733.9957	18.71870411	73.67165822	6.63804045
+POS	Union	Reviewed	consensus	Glycerolipids	Monoradylglycerols	1	25607.695	1.958628037	7.708619918	0.6945700974
+POS	Union	Reviewed	consensus	Glycerophospholipids	Glycerophosphocholines	2	6322.8135	0.4836061892	1.90334062	0.1714967782
+POS	Union	Reviewed	consensus	Steroids and steroid derivatives	Unassigned	1	6385.458	0.4883976112	1.922198336	0.1731959157
+POS	Union	Reviewed	consensus	Unassigned	Unassigned	3	40265.9938	3.079781464	12.12117068	1.09215434
+NEG	Union	Reviewed	consensus	Glycerophospholipids	Glycerophosphocholines	1	942.22205	0.2471079255	3.083482765	0.07976750668
+NEG	Union	Reviewed	consensus	Glycerophospholipids	Glycerophosphoethanolamines	1	13938.497	3.655521623	45.61463539	1.180018184
+NEG	Union	Reviewed	consensus	Unassigned	Unassigned	1	15676.353	4.111293159	51.30188185	1.327143207
+POS	All	Series	largest	Fatty Acyls	Fatty acid esters	2	8879.6286	0.2737046032	0.9055842555	0.2408465307
+POS	All	Series	largest	Fatty Acyls	Fatty acids and conjugates	2	11738.5688	0.3618282318	1.197151769	0.318390971
+POS	All	Series	largest	Fatty Acyls	Fatty amides	27	795256.8943	24.51290279	81.10385636	21.5701436
+POS	All	Series	largest	Glycerolipids	Monoradylglycerols	2	38663.58	1.191761536	3.943084884	1.048691283
+POS	All	Series	largest	Glycerophospholipids	Glycerophosphocholines	2	6322.8135	0.1948936423	0.6448288114	0.1714967782
+POS	All	Series	largest	Steroids and steroid derivatives	Unassigned	1	6385.458	0.1968245888	0.6512175778	0.1731959157
+POS	All	Series	largest	Unassigned	Unassigned	4	113294.4638	3.492174916	11.55427634	3.072941425
+NEG	All	Series	largest	Fatty Acyls	Fatty acids and conjugates	2	10105.219	0.8575611289	23.99649814	0.8554969862
+NEG	All	Series	largest	Fatty Acyls	Unassigned	1	1448.9326	0.1229610438	3.44072785	0.1226650776
+NEG	All	Series	largest	Glycerophospholipids	Glycerophosphocholines	1	942.22205	0.07995996968	2.23746063	0.07976750668
+NEG	All	Series	largest	Glycerophospholipids	Glycerophosphoethanolamines	1	13938.497	1.182865332	33.09924479	1.180018184
+NEG	All	Series	largest	Unassigned	Unassigned	1	15676.353	1.330345337	37.22606859	1.327143207
+POS	All	Series	consensus	Fatty Acyls	Fatty acid esters	2	8879.6286	0.2737046032	0.9055842555	0.2408465307
+POS	All	Series	consensus	Fatty Acyls	Fatty acids and conjugates	2	11738.5688	0.3618282318	1.197151769	0.318390971
+POS	All	Series	consensus	Fatty Acyls	Fatty amides	27	795256.8943	24.51290279	81.10385636	21.5701436
+POS	All	Series	consensus	Glycerolipids	Monoradylglycerols	2	38663.58	1.191761536	3.943084884	1.048691283
+POS	All	Series	consensus	Glycerophospholipids	Glycerophosphocholines	2	6322.8135	0.1948936423	0.6448288114	0.1714967782
+POS	All	Series	consensus	Steroids and steroid derivatives	Unassigned	1	6385.458	0.1968245888	0.6512175778	0.1731959157
+POS	All	Series	consensus	Unassigned	Unassigned	4	113294.4638	3.492174916	11.55427634	3.072941425
+NEG	All	Series	consensus	Fatty Acyls	Fatty acids and conjugates	2	10105.219	0.8575611289	23.99649814	0.8554969862
+NEG	All	Series	consensus	Fatty Acyls	Unassigned	1	1448.9326	0.1229610438	3.44072785	0.1226650776
+NEG	All	Series	consensus	Glycerophospholipids	Glycerophosphocholines	1	942.22205	0.07995996968	2.23746063	0.07976750668
+NEG	All	Series	consensus	Glycerophospholipids	Glycerophosphoethanolamines	1	13938.497	1.182865332	33.09924479	1.180018184
+NEG	All	Series	consensus	Unassigned	Unassigned	1	15676.353	1.330345337	37.22606859	1.327143207
+POS	Flag14	Series	largest	Fatty Acyls	Fatty acid esters	2	8879.6286	0.3622313123	1.521852894	0.2408465307
+POS	Flag14	Series	largest	Fatty Acyls	Fatty acids and conjugates	1	7469.0312	0.3046880782	1.280094839	0.2025862042
+POS	Flag14	Series	largest	Fatty Acyls	Fatty amides	23	402459.8558	16.41775442	68.97638672	10.91611647
+POS	Flag14	Series	largest	Glycerolipids	Monoradylglycerols	2	38663.58	1.577223548	6.62643493	1.048691283
+POS	Flag14	Series	largest	Glycerophospholipids	Glycerophosphocholines	2	6322.8135	0.2579298228	1.083648028	0.1714967782
+POS	Flag14	Series	largest	Steroids and steroid derivatives	Unassigned	1	6385.458	0.2604853125	1.094384481	0.1731959157
+POS	Flag14	Series	largest	Unassigned	Unassigned	4	113294.4638	4.621680044	19.4171981	3.072941425
+NEG	Flag14	Series	largest	Fatty Acyls	Fatty acids and conjugates	2	10105.219	0.8575611289	23.99649814	0.8554969862
+NEG	Flag14	Series	largest	Fatty Acyls	Unassigned	1	1448.9326	0.1229610438	3.44072785	0.1226650776
+NEG	Flag14	Series	largest	Glycerophospholipids	Glycerophosphocholines	1	942.22205	0.07995996968	2.23746063	0.07976750668
+NEG	Flag14	Series	largest	Glycerophospholipids	Glycerophosphoethanolamines	1	13938.497	1.182865332	33.09924479	1.180018184
+NEG	Flag14	Series	largest	Unassigned	Unassigned	1	15676.353	1.330345337	37.22606859	1.327143207
+POS	Flag14	Series	consensus	Fatty Acyls	Fatty acid esters	2	8879.6286	0.3622313123	1.521852894	0.2408465307
+POS	Flag14	Series	consensus	Fatty Acyls	Fatty acids and conjugates	1	7469.0312	0.3046880782	1.280094839	0.2025862042
+POS	Flag14	Series	consensus	Fatty Acyls	Fatty amides	23	402459.8558	16.41775442	68.97638672	10.91611647
+POS	Flag14	Series	consensus	Glycerolipids	Monoradylglycerols	2	38663.58	1.577223548	6.62643493	1.048691283
+POS	Flag14	Series	consensus	Glycerophospholipids	Glycerophosphocholines	2	6322.8135	0.2579298228	1.083648028	0.1714967782
+POS	Flag14	Series	consensus	Steroids and steroid derivatives	Unassigned	1	6385.458	0.2604853125	1.094384481	0.1731959157
+POS	Flag14	Series	consensus	Unassigned	Unassigned	4	113294.4638	4.621680044	19.4171981	3.072941425
+NEG	Flag14	Series	consensus	Fatty Acyls	Fatty acids and conjugates	2	10105.219	0.8575611289	23.99649814	0.8554969862
+NEG	Flag14	Series	consensus	Fatty Acyls	Unassigned	1	1448.9326	0.1229610438	3.44072785	0.1226650776
+NEG	Flag14	Series	consensus	Glycerophospholipids	Glycerophosphocholines	1	942.22205	0.07995996968	2.23746063	0.07976750668
+NEG	Flag14	Series	consensus	Glycerophospholipids	Glycerophosphoethanolamines	1	13938.497	1.182865332	33.09924479	1.180018184
+NEG	Flag14	Series	consensus	Unassigned	Unassigned	1	15676.353	1.330345337	37.22606859	1.327143207
+POS	Focus8	Series	largest	Fatty Acyls	Fatty acid esters	2	8879.6286	0.2975367842	0.9055842555	0.2408465307
+POS	Focus8	Series	largest	Fatty Acyls	Fatty acids and conjugates	2	11738.5688	0.3933335694	1.197151769	0.318390971
+POS	Focus8	Series	largest	Fatty Acyls	Fatty amides	27	795256.8943	26.64730583	81.10385636	21.5701436
+POS	Focus8	Series	largest	Glycerolipids	Monoradylglycerols	2	38663.58	1.295531354	3.943084884	1.048691283
+POS	Focus8	Series	largest	Glycerophospholipids	Glycerophosphocholines	2	6322.8135	0.2118635453	0.6448288114	0.1714967782
+POS	Focus8	Series	largest	Steroids and steroid derivatives	Unassigned	1	6385.458	0.2139626244	0.6512175778	0.1731959157
+POS	Focus8	Series	largest	Unassigned	Unassigned	4	113294.4638	3.796247788	11.55427634	3.072941425
+NEG	Focus8	Series	largest	Fatty Acyls	Fatty acids and conjugates	2	10105.219	1.012482194	23.99649814	0.8554969862
+NEG	Focus8	Series	largest	Fatty Acyls	Unassigned	1	1448.9326	0.145174336	3.44072785	0.1226650776
+NEG	Focus8	Series	largest	Glycerophospholipids	Glycerophosphocholines	1	942.22205	0.09440498508	2.23746063	0.07976750668
+NEG	Focus8	Series	largest	Glycerophospholipids	Glycerophosphoethanolamines	1	13938.497	1.396553606	33.09924479	1.180018184
+NEG	Focus8	Series	largest	Unassigned	Unassigned	1	15676.353	1.570676329	37.22606859	1.327143207
+POS	Focus8	Series	consensus	Fatty Acyls	Fatty acid esters	2	8879.6286	0.2975367842	0.9055842555	0.2408465307
+POS	Focus8	Series	consensus	Fatty Acyls	Fatty acids and conjugates	2	11738.5688	0.3933335694	1.197151769	0.318390971
+POS	Focus8	Series	consensus	Fatty Acyls	Fatty amides	27	795256.8943	26.64730583	81.10385636	21.5701436
+POS	Focus8	Series	consensus	Glycerolipids	Monoradylglycerols	2	38663.58	1.295531354	3.943084884	1.048691283
+POS	Focus8	Series	consensus	Glycerophospholipids	Glycerophosphocholines	2	6322.8135	0.2118635453	0.6448288114	0.1714967782
+POS	Focus8	Series	consensus	Steroids and steroid derivatives	Unassigned	1	6385.458	0.2139626244	0.6512175778	0.1731959157
+POS	Focus8	Series	consensus	Unassigned	Unassigned	4	113294.4638	3.796247788	11.55427634	3.072941425
+NEG	Focus8	Series	consensus	Fatty Acyls	Fatty acids and conjugates	2	10105.219	1.012482194	23.99649814	0.8554969862
+NEG	Focus8	Series	consensus	Fatty Acyls	Unassigned	1	1448.9326	0.145174336	3.44072785	0.1226650776
+NEG	Focus8	Series	consensus	Glycerophospholipids	Glycerophosphocholines	1	942.22205	0.09440498508	2.23746063	0.07976750668
+NEG	Focus8	Series	consensus	Glycerophospholipids	Glycerophosphoethanolamines	1	13938.497	1.396553606	33.09924479	1.180018184
+NEG	Focus8	Series	consensus	Unassigned	Unassigned	1	15676.353	1.570676329	37.22606859	1.327143207
+POS	Persistent	Series	largest	Fatty Acyls	Fatty acid esters	2	8879.6286	0.6552310251	2.673012229	0.2408465307
+POS	Persistent	Series	largest	Fatty Acyls	Fatty amides	19	244733.9957	18.05901059	73.67165822	6.63804045
+POS	Persistent	Series	largest	Glycerolipids	Monoradylglycerols	1	25607.695	1.889601131	7.708619918	0.6945700974
+POS	Persistent	Series	largest	Glycerophospholipids	Glycerophosphocholines	2	6322.8135	0.4665627086	1.90334062	0.1714967782
+POS	Persistent	Series	largest	Steroids and steroid derivatives	Unassigned	1	6385.458	0.4711852691	1.922198336	0.1731959157
+POS	Persistent	Series	largest	Unassigned	Unassigned	3	40265.9938	2.971242333	12.12117068	1.09215434
+NEG	Persistent	Series	largest	Glycerophospholipids	Glycerophosphocholines	1	942.22205	0.2471079255	3.083482765	0.07976750668
+NEG	Persistent	Series	largest	Glycerophospholipids	Glycerophosphoethanolamines	1	13938.497	3.655521623	45.61463539	1.180018184
+NEG	Persistent	Series	largest	Unassigned	Unassigned	1	15676.353	4.111293159	51.30188185	1.327143207
+POS	Persistent	Series	consensus	Fatty Acyls	Fatty acid esters	2	8879.6286	0.6552310251	2.673012229	0.2408465307
+POS	Persistent	Series	consensus	Fatty Acyls	Fatty amides	19	244733.9957	18.05901059	73.67165822	6.63804045
+POS	Persistent	Series	consensus	Glycerolipids	Monoradylglycerols	1	25607.695	1.889601131	7.708619918	0.6945700974
+POS	Persistent	Series	consensus	Glycerophospholipids	Glycerophosphocholines	2	6322.8135	0.4665627086	1.90334062	0.1714967782
+POS	Persistent	Series	consensus	Steroids and steroid derivatives	Unassigned	1	6385.458	0.4711852691	1.922198336	0.1731959157
+POS	Persistent	Series	consensus	Unassigned	Unassigned	3	40265.9938	2.971242333	12.12117068	1.09215434
+NEG	Persistent	Series	consensus	Glycerophospholipids	Glycerophosphocholines	1	942.22205	0.2471079255	3.083482765	0.07976750668
+NEG	Persistent	Series	consensus	Glycerophospholipids	Glycerophosphoethanolamines	1	13938.497	3.655521623	45.61463539	1.180018184
+NEG	Persistent	Series	consensus	Unassigned	Unassigned	1	15676.353	4.111293159	51.30188185	1.327143207
+POS	Union	Series	largest	Fatty Acyls	Fatty acid esters	2	8879.6286	0.6791665369	2.673012229	0.2408465307
+POS	Union	Series	largest	Fatty Acyls	Fatty amides	19	244733.9957	18.71870411	73.67165822	6.63804045
+POS	Union	Series	largest	Glycerolipids	Monoradylglycerols	1	25607.695	1.958628037	7.708619918	0.6945700974
+POS	Union	Series	largest	Glycerophospholipids	Glycerophosphocholines	2	6322.8135	0.4836061892	1.90334062	0.1714967782
+POS	Union	Series	largest	Steroids and steroid derivatives	Unassigned	1	6385.458	0.4883976112	1.922198336	0.1731959157
+POS	Union	Series	largest	Unassigned	Unassigned	3	40265.9938	3.079781464	12.12117068	1.09215434
+NEG	Union	Series	largest	Glycerophospholipids	Glycerophosphocholines	1	942.22205	0.2471079255	3.083482765	0.07976750668
+NEG	Union	Series	largest	Glycerophospholipids	Glycerophosphoethanolamines	1	13938.497	3.655521623	45.61463539	1.180018184
+NEG	Union	Series	largest	Unassigned	Unassigned	1	15676.353	4.111293159	51.30188185	1.327143207
+POS	Union	Series	consensus	Fatty Acyls	Fatty acid esters	2	8879.6286	0.6791665369	2.673012229	0.2408465307
+POS	Union	Series	consensus	Fatty Acyls	Fatty amides	19	244733.9957	18.71870411	73.67165822	6.63804045
+POS	Union	Series	consensus	Glycerolipids	Monoradylglycerols	1	25607.695	1.958628037	7.708619918	0.6945700974
+POS	Union	Series	consensus	Glycerophospholipids	Glycerophosphocholines	2	6322.8135	0.4836061892	1.90334062	0.1714967782
+POS	Union	Series	consensus	Steroids and steroid derivatives	Unassigned	1	6385.458	0.4883976112	1.922198336	0.1731959157
+POS	Union	Series	consensus	Unassigned	Unassigned	3	40265.9938	3.079781464	12.12117068	1.09215434
+NEG	Union	Series	consensus	Glycerophospholipids	Glycerophosphocholines	1	942.22205	0.2471079255	3.083482765	0.07976750668
+NEG	Union	Series	consensus	Glycerophospholipids	Glycerophosphoethanolamines	1	13938.497	3.655521623	45.61463539	1.180018184
+NEG	Union	Series	consensus	Unassigned	Unassigned	1	15676.353	4.111293159	51.30188185	1.327143207
+POS	All	Expanded	largest	Fatty Acyls	Fatty acid esters	1	1513.988	0.04862076015	0.158260066	0.04106464064
+POS	All	Expanded	largest	Fatty Acyls	Fatty acids and conjugates	2	11738.5688	0.3769766591	1.227055084	0.318390971
+POS	All	Expanded	largest	Fatty Acyls	Fatty amides	25	789640.5687	25.35880383	82.54264135	21.41780925
+POS	All	Expanded	largest	Glycerolipids	Monoradylglycerols	2	38663.58	1.241656242	4.041578085	1.048691283
+POS	All	Expanded	largest	Glycerophospholipids	Glycerophosphocholines	2	6322.8135	0.2030531277	0.6609358077	0.1714967782
+POS	All	Expanded	largest	Steroids and steroid derivatives	Unassigned	1	6385.458	0.2050649159	0.6674841573	0.1731959157
+POS	All	Expanded	largest	Unassigned	Unassigned	3	102380.6498	3.287889348	10.70204545	2.776920684
+NEG	All	Expanded	largest	Fatty Acyls	Fatty acids and conjugates	2	10105.219	0.8675272754	23.99649814	0.8554969862
+NEG	All	Expanded	largest	Fatty Acyls	Unassigned	1	1448.9326	0.1243900356	3.44072785	0.1226650776
+NEG	All	Expanded	largest	Glycerophospholipids	Glycerophosphocholines	1	942.22205	0.08088922446	2.23746063	0.07976750668
+NEG	All	Expanded	largest	Glycerophospholipids	Glycerophosphoethanolamines	1	13938.497	1.196612001	33.09924479	1.180018184
+NEG	All	Expanded	largest	Unassigned	Unassigned	1	15676.353	1.345805945	37.22606859	1.327143207
+POS	All	Expanded	consensus	Fatty Acyls	Fatty acid esters	1	1513.988	0.04862076015	0.158260066	0.04106464064
+POS	All	Expanded	consensus	Fatty Acyls	Fatty acids and conjugates	2	11738.5688	0.3769766591	1.227055084	0.318390971
+POS	All	Expanded	consensus	Fatty Acyls	Fatty amides	25	789640.5687	25.35880383	82.54264135	21.41780925
+POS	All	Expanded	consensus	Glycerolipids	Monoradylglycerols	2	38663.58	1.241656242	4.041578085	1.048691283
+POS	All	Expanded	consensus	Glycerophospholipids	Glycerophosphocholines	2	6322.8135	0.2030531277	0.6609358077	0.1714967782
+POS	All	Expanded	consensus	Steroids and steroid derivatives	Unassigned	1	6385.458	0.2050649159	0.6674841573	0.1731959157
+POS	All	Expanded	consensus	Unassigned	Unassigned	3	102380.6498	3.287889348	10.70204545	2.776920684
+NEG	All	Expanded	consensus	Fatty Acyls	Fatty acids and conjugates	2	10105.219	0.8675272754	38.22685245	0.8554969862
+NEG	All	Expanded	consensus	Fatty Acyls	Unassigned	1	1448.9326	0.1243900356	5.481141252	0.1226650776
+NEG	All	Expanded	consensus	Glycerophospholipids	Glycerophosphocholines	1	942.22205	0.08088922446	3.564314963	0.07976750668
+NEG	All	Expanded	consensus	Glycerophospholipids	Glycerophosphoethanolamines	1	13938.497	1.196612001	52.72769133	1.180018184
+POS	Flag14	Expanded	largest	Fatty Acyls	Fatty acid esters	1	1513.988	0.06522989555	0.2705583774	0.04106464064
+POS	Flag14	Expanded	largest	Fatty Acyls	Fatty acids and conjugates	1	7469.0312	0.3218018406	1.334758903	0.2025862042
+POS	Flag14	Expanded	largest	Fatty Acyls	Fatty amides	21	396843.5302	17.09793078	70.91822499	10.76378211
+POS	Flag14	Expanded	largest	Glycerolipids	Monoradylglycerols	2	38663.58	1.665813259	6.90940448	1.048691283
+POS	Flag14	Expanded	largest	Glycerophospholipids	Glycerophosphocholines	2	6322.8135	0.272417261	1.129923197	0.1714967782
+POS	Flag14	Expanded	largest	Steroids and steroid derivatives	Unassigned	1	6385.458	0.2751162878	1.14111813	0.1731959157
+POS	Flag14	Expanded	largest	Unassigned	Unassigned	3	102380.6498	4.411051536	18.29601192	2.776920684
+NEG	Flag14	Expanded	largest	Fatty Acyls	Fatty acids and conjugates	2	10105.219	0.8675272754	23.99649814	0.8554969862
+NEG	Flag14	Expanded	largest	Fatty Acyls	Unassigned	1	1448.9326	0.1243900356	3.44072785	0.1226650776
+NEG	Flag14	Expanded	largest	Glycerophospholipids	Glycerophosphocholines	1	942.22205	0.08088922446	2.23746063	0.07976750668
+NEG	Flag14	Expanded	largest	Glycerophospholipids	Glycerophosphoethanolamines	1	13938.497	1.196612001	33.09924479	1.180018184
+NEG	Flag14	Expanded	largest	Unassigned	Unassigned	1	15676.353	1.345805945	37.22606859	1.327143207
+POS	Flag14	Expanded	consensus	Fatty Acyls	Fatty acid esters	1	1513.988	0.06522989555	0.2705583774	0.04106464064
+POS	Flag14	Expanded	consensus	Fatty Acyls	Fatty acids and conjugates	1	7469.0312	0.3218018406	1.334758903	0.2025862042
+POS	Flag14	Expanded	consensus	Fatty Acyls	Fatty amides	21	396843.5302	17.09793078	70.91822499	10.76378211
+POS	Flag14	Expanded	consensus	Glycerolipids	Monoradylglycerols	2	38663.58	1.665813259	6.90940448	1.048691283
+POS	Flag14	Expanded	consensus	Glycerophospholipids	Glycerophosphocholines	2	6322.8135	0.272417261	1.129923197	0.1714967782
+POS	Flag14	Expanded	consensus	Steroids and steroid derivatives	Unassigned	1	6385.458	0.2751162878	1.14111813	0.1731959157
+POS	Flag14	Expanded	consensus	Unassigned	Unassigned	3	102380.6498	4.411051536	18.29601192	2.776920684
+NEG	Flag14	Expanded	consensus	Fatty Acyls	Fatty acids and conjugates	2	10105.219	0.8675272754	38.22685245	0.8554969862
+NEG	Flag14	Expanded	consensus	Fatty Acyls	Unassigned	1	1448.9326	0.1243900356	5.481141252	0.1226650776
+NEG	Flag14	Expanded	consensus	Glycerophospholipids	Glycerophosphocholines	1	942.22205	0.08088922446	3.564314963	0.07976750668
+NEG	Flag14	Expanded	consensus	Glycerophospholipids	Glycerophosphoethanolamines	1	13938.497	1.196612001	52.72769133	1.180018184
+POS	Focus8	Expanded	largest	Fatty Acyls	Fatty acid esters	1	1513.988	0.05304767858	0.158260066	0.04106464064
+POS	Focus8	Expanded	largest	Fatty Acyls	Fatty acids and conjugates	2	11738.5688	0.4113003701	1.227055084	0.318390971
+POS	Focus8	Expanded	largest	Fatty Acyls	Fatty amides	25	789640.5687	27.66772199	82.54264135	21.41780925
+POS	Focus8	Expanded	largest	Glycerolipids	Monoradylglycerols	2	38663.58	1.354708997	4.041578085	1.048691283
+POS	Focus8	Expanded	largest	Glycerophospholipids	Glycerophosphocholines	2	6322.8135	0.2215411075	0.6609358077	0.1714967782
+POS	Focus8	Expanded	largest	Steroids and steroid derivatives	Unassigned	1	6385.458	0.2237360689	0.6674841573	0.1731959157
+POS	Focus8	Expanded	largest	Unassigned	Unassigned	3	102380.6498	3.587251552	10.70204545	2.776920684
+NEG	Focus8	Expanded	largest	Fatty Acyls	Fatty acids and conjugates	2	10105.219	1.026403649	23.99649814	0.8554969862
+NEG	Focus8	Expanded	largest	Fatty Acyls	Unassigned	1	1448.9326	0.147170458	3.44072785	0.1226650776
+NEG	Focus8	Expanded	largest	Glycerophospholipids	Glycerophosphocholines	1	942.22205	0.09570303728	2.23746063	0.07976750668
+NEG	Focus8	Expanded	largest	Glycerophospholipids	Glycerophosphoethanolamines	1	13938.497	1.415755976	33.09924479	1.180018184
+NEG	Focus8	Expanded	largest	Unassigned	Unassigned	1	15676.353	1.592272857	37.22606859	1.327143207
+POS	Focus8	Expanded	consensus	Fatty Acyls	Fatty acid esters	1	1513.988	0.05304767858	0.158260066	0.04106464064
+POS	Focus8	Expanded	consensus	Fatty Acyls	Fatty acids and conjugates	2	11738.5688	0.4113003701	1.227055084	0.318390971
+POS	Focus8	Expanded	consensus	Fatty Acyls	Fatty amides	25	789640.5687	27.66772199	82.54264135	21.41780925
+POS	Focus8	Expanded	consensus	Glycerolipids	Monoradylglycerols	2	38663.58	1.354708997	4.041578085	1.048691283
+POS	Focus8	Expanded	consensus	Glycerophospholipids	Glycerophosphocholines	2	6322.8135	0.2215411075	0.6609358077	0.1714967782
+POS	Focus8	Expanded	consensus	Steroids and steroid derivatives	Unassigned	1	6385.458	0.2237360689	0.6674841573	0.1731959157
+POS	Focus8	Expanded	consensus	Unassigned	Unassigned	3	102380.6498	3.587251552	10.70204545	2.776920684
+NEG	Focus8	Expanded	consensus	Fatty Acyls	Fatty acids and conjugates	2	10105.219	1.026403649	38.22685245	0.8554969862
+NEG	Focus8	Expanded	consensus	Fatty Acyls	Unassigned	1	1448.9326	0.147170458	5.481141252	0.1226650776
+NEG	Focus8	Expanded	consensus	Glycerophospholipids	Glycerophosphocholines	1	942.22205	0.09570303728	3.564314963	0.07976750668
+NEG	Focus8	Expanded	consensus	Glycerophospholipids	Glycerophosphoethanolamines	1	13938.497	1.415755976	52.72769133	1.180018184
+POS	Persistent	Expanded	largest	Fatty Acyls	Fatty acid esters	1	1513.988	0.1236206433	0.491076536	0.04106464064
+POS	Persistent	Expanded	largest	Fatty Acyls	Fatty amides	17	239117.6701	19.5245142	77.56011087	6.48570609
+POS	Persistent	Expanded	largest	Glycerolipids	Monoradylglycerols	1	25607.695	2.090927887	8.306101605	0.6945700974
+POS	Persistent	Expanded	largest	Glycerophospholipids	Glycerophosphocholines	2	6322.8135	0.5162724357	2.050865232	0.1714967782
+POS	Persistent	Expanded	largest	Steroids and steroid derivatives	Unassigned	1	6385.458	0.5213875049	2.071184577	0.1731959157
+POS	Persistent	Expanded	largest	Unassigned	Unassigned	2	29352.1798	2.396673784	9.520661181	0.796133599
+NEG	Persistent	Expanded	largest	Glycerophospholipids	Glycerophosphocholines	1	942.22205	0.253888631	3.083482765	0.07976750668
+NEG	Persistent	Expanded	largest	Glycerophospholipids	Glycerophosphoethanolamines	1	13938.497	3.755830084	45.61463539	1.180018184
+NEG	Persistent	Expanded	largest	Unassigned	Unassigned	1	15676.353	4.224108109	51.30188185	1.327143207
+POS	Persistent	Expanded	consensus	Fatty Acyls	Fatty acid esters	1	1513.988	0.1236206433	0.491076536	0.04106464064
+POS	Persistent	Expanded	consensus	Fatty Acyls	Fatty amides	17	239117.6701	19.5245142	77.56011087	6.48570609
+POS	Persistent	Expanded	consensus	Glycerolipids	Monoradylglycerols	1	25607.695	2.090927887	8.306101605	0.6945700974
+POS	Persistent	Expanded	consensus	Glycerophospholipids	Glycerophosphocholines	2	6322.8135	0.5162724357	2.050865232	0.1714967782
+POS	Persistent	Expanded	consensus	Steroids and steroid derivatives	Unassigned	1	6385.458	0.5213875049	2.071184577	0.1731959157
+POS	Persistent	Expanded	consensus	Unassigned	Unassigned	2	29352.1798	2.396673784	9.520661181	0.796133599
+NEG	Persistent	Expanded	consensus	Glycerophospholipids	Glycerophosphocholines	1	942.22205	0.253888631	6.331831458	0.07976750668
+NEG	Persistent	Expanded	consensus	Glycerophospholipids	Glycerophosphoethanolamines	1	13938.497	3.755830084	93.66816854	1.180018184
+POS	Union	Expanded	largest	Fatty Acyls	Fatty acid esters	1	1513.988	0.1286371544	0.491076536	0.04106464064
+POS	Union	Expanded	largest	Fatty Acyls	Fatty amides	17	239117.6701	20.31681668	77.56011087	6.48570609
+POS	Union	Expanded	largest	Glycerolipids	Monoradylglycerols	1	25607.695	2.175777493	8.306101605	0.6945700974
+POS	Union	Expanded	largest	Glycerophospholipids	Glycerophosphocholines	2	6322.8135	0.5372227101	2.050865232	0.1714967782
+POS	Union	Expanded	largest	Steroids and steroid derivatives	Unassigned	1	6385.458	0.5425453482	2.071184577	0.1731959157
+POS	Union	Expanded	largest	Unassigned	Unassigned	2	29352.1798	2.493930523	9.520661181	0.796133599
+NEG	Union	Expanded	largest	Glycerophospholipids	Glycerophosphocholines	1	942.22205	0.253888631	3.083482765	0.07976750668
+NEG	Union	Expanded	largest	Glycerophospholipids	Glycerophosphoethanolamines	1	13938.497	3.755830084	45.61463539	1.180018184
+NEG	Union	Expanded	largest	Unassigned	Unassigned	1	15676.353	4.224108109	51.30188185	1.327143207
+POS	Union	Expanded	consensus	Fatty Acyls	Fatty acid esters	1	1513.988	0.1286371544	0.491076536	0.04106464064
+POS	Union	Expanded	consensus	Fatty Acyls	Fatty amides	17	239117.6701	20.31681668	77.56011087	6.48570609
+POS	Union	Expanded	consensus	Glycerolipids	Monoradylglycerols	1	25607.695	2.175777493	8.306101605	0.6945700974
+POS	Union	Expanded	consensus	Glycerophospholipids	Glycerophosphocholines	2	6322.8135	0.5372227101	2.050865232	0.1714967782
+POS	Union	Expanded	consensus	Steroids and steroid derivatives	Unassigned	1	6385.458	0.5425453482	2.071184577	0.1731959157
+POS	Union	Expanded	consensus	Unassigned	Unassigned	2	29352.1798	2.493930523	9.520661181	0.796133599
+NEG	Union	Expanded	consensus	Glycerophospholipids	Glycerophosphocholines	1	942.22205	0.253888631	6.331831458	0.07976750668
+NEG	Union	Expanded	consensus	Glycerophospholipids	Glycerophosphoethanolamines	1	13938.497	3.755830084	93.66816854	1.180018184

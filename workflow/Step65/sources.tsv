@@ -1,0 +1,10 @@
+name	sha256	url
+Blank_01_VR_01.mzML	59b30d3eab33baf3d4fa940ade3e16712a31bdb1e1bc9813cb0692e53ad8aa42	https://ftp.ebi.ac.uk/pub/databases/metabolights/studies/public/MTBLS14098/FILES/DERIVED_FILES/Blank_01_VR_01.mzML
+Blank_01_VR_02.mzML	2f66e68ab4239efeb49b4399285f73451f303c3967d297b66072f5a8a0a47dbf	https://ftp.ebi.ac.uk/pub/databases/metabolights/studies/public/MTBLS14098/FILES/DERIVED_FILES/Blank_01_VR_02.mzML
+Blank_01_VR_03.mzML	e2f2dc9c5861575c0cb51881789c27f47eccfd74dd78bae4bae736198d484c52	https://ftp.ebi.ac.uk/pub/databases/metabolights/studies/public/MTBLS14098/FILES/DERIVED_FILES/Blank_01_VR_03.mzML
+Control_01_A01_1.mzML	a508420c6d5498b3e9966e4c81f2eb9b2d564edad822153812960ccd7efa35a4	https://ftp.ebi.ac.uk/pub/databases/metabolights/studies/public/MTBLS14098/FILES/DERIVED_FILES/Control_01_A01_1.mzML
+Control_01_A01_2.mzML	ba6070a93009340f1adc87d038ed5837465e618d4f462c649f3169bf98af59fb	https://ftp.ebi.ac.uk/pub/databases/metabolights/studies/public/MTBLS14098/FILES/DERIVED_FILES/Control_01_A01_2.mzML
+Control_01_A01_3.mzML	6a0505abb70ed4055a46d07cd732be9ff9d1b071e95f2a6fddbc52640695bbc2	https://ftp.ebi.ac.uk/pub/databases/metabolights/studies/public/MTBLS14098/FILES/DERIVED_FILES/Control_01_A01_3.mzML
+mf	ad53ab4087f424e4913fb21a767a86a1b2e788de57a1b3b4e5477398eaa4822e	https://www.ebi.ac.uk/metabolights/ws/studies/MTBLS14098/download?file=m_MTBLS14098_LC-MS_positive_reverse-phase_metabolite_profiling_v2_maf.tsv
+samp	563ae3fddfefd6ba12310818e68818ccb1e95dd34d36f8a7dc98cabeff963a7a	https://www.ebi.ac.uk/metabolights/ws/studies/MTBLS14098/download?file=s_MTBLS14098.txt
+assay	13213da5feeac0c6a4fc171d96b80ce45d79cd40fa2b41463de3484a947b1376	https://www.ebi.ac.uk/metabolights/ws/studies/MTBLS14098/download?file=a_MTBLS14098_LC-MS_positive_reverse-phase_metabolite_profiling.txt

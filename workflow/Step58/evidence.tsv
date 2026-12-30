@@ -1,0 +1,21 @@
+mode	metric	n	area_pct
+NEG	Retained	540	100
+NEG	Query	84	57.78729869
+NEG	Primary spectral match	2	2.310483044
+NEG	Still passes after one ion removed	2	2.310483044
+NEG	One passing key	2	2.310483044
+NEG	Priority	4	3.253630455
+NEG	Confirmed	0	0
+NEG	Superclass	50	19.65094071
+NEG	Superclass and primary match	2	2.310483044
+NEG	Superclass only without primary match	48	17.34045766
+POS	Retained	1240	100
+POS	Query	138	64.14270231
+POS	Primary spectral match	46	37.39050114
+POS	Still passes after one ion removed	28	24.8277137
+POS	One passing key	13	15.33964691
+POS	Priority	12	5.333903729
+POS	Confirmed	0	0
+POS	Superclass	117	61.00831706
+POS	Superclass and primary match	45	37.17091777
+POS	Superclass only without primary match	72	23.83739929

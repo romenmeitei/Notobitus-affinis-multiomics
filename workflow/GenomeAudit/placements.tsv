@@ -1,0 +1,96 @@
+Analysis	Matrix	Group	Archived	Fresh	Archived_pass	Fresh_pass
+selected	Cytidylyltransferase_Full_70	PCYT2 | PCYT1	100/100	100/100	True	True
+selected	Cytidylyltransferase_Full_70	MP17 + R75	96.4/85	96.4/85	False	False
+selected	Cytidylyltransferase_Full_70	MP13 + R60	absent	absent	False	False
+selected	Cytidylyltransferase_Full_70_reduced	PCYT2 | PCYT1	100/100	100/100	True	True
+selected	Cytidylyltransferase_Full_70_reduced	MP17 + R75	96.9/81	96.9/81	False	False
+selected	Cytidylyltransferase_Full_70_reduced	MP13 + R60	absent	absent	False	False
+selected	Cytidylyltransferase_Full_80	PCYT2 | PCYT1	100/100	100/100	True	True
+selected	Cytidylyltransferase_Full_80	MP17 + R75	95.1/77	95.1/77	False	False
+selected	Cytidylyltransferase_Full_80	MP13 + R60	absent	absent	False	False
+selected	Cytidylyltransferase_Primary_70	PCYT2 | PCYT1	100/100	100/100	True	True
+selected	Cytidylyltransferase_Primary_70	MP17 + R75	85.2/76	85.2/76	False	False
+selected	Cytidylyltransferase_Primary_70	MP13 + R60	absent	absent	False	False
+selected	Cytidylyltransferase_Primary_70_reduced	PCYT2 | PCYT1	100/100	100/100	True	True
+selected	Cytidylyltransferase_Primary_70_reduced	MP17 + R75	83.6/73	83.6/73	False	False
+selected	Cytidylyltransferase_Primary_70_reduced	MP13 + R60	absent	absent	False	False
+selected	Kinase_Core_70	ETNK | CHK	100/100	100/100	True	True
+selected	Kinase_Core_70	MP4 + R80	98.4/100	98.4/100	True	True
+selected	Kinase_Core_70	MP6 + R120	99.4/100	99.4/100	True	True
+selected	Kinase_Core_70	MP4 + MP5 + R80 + R11	85.4/89	85.4/89	False	False
+selected	Kinase_Core_80	ETNK | CHK	100/100	100/100	True	True
+selected	Kinase_Core_80	MP4 + R80	98.7/100	98.7/100	True	True
+selected	Kinase_Core_80	MP6 + R120	99.9/100	99.9/100	True	True
+selected	Kinase_Core_80	MP4 + MP5 + R80 + R11	86.6/89	86.6/89	False	False
+selected	Kinase_Full_70	ETNK | CHK	100/100	100/100	True	True
+selected	Kinase_Full_70	MP4 + R80	98.8/99	98.8/99	True	True
+selected	Kinase_Full_70	MP6 + R120	99.7/100	99.7/100	True	True
+selected	Kinase_Full_70	MP4 + MP5 + R80 + R11	82.3/87	82.3/87	False	False
+selected	Kinase_Full_80	ETNK | CHK	100/100	100/100	True	True
+selected	Kinase_Full_80	MP4 + R80	99.1/100	99.1/100	True	True
+selected	Kinase_Full_80	MP6 + R120	99.5/100	99.5/100	True	True
+selected	Kinase_Full_80	MP4 + MP5 + R80 + R11	83.8/86	83.8/86	False	False
+selected	Phosphotransferase_Core_70	SELENOI side	100/100	100/100	True	True
+selected	Phosphotransferase_Core_70	MP24 + R56	absent	absent	False	False
+selected	Phosphotransferase_Core_70	MP24 + CEPT1	absent	absent	False	False
+selected	Phosphotransferase_Core_70	CHPT1 + CEPT1	97.9/98	97.9/98	True	True
+selected	Phosphotransferase_Core_70_reduced	SELENOI side	99.7/100	99.7/100	True	True
+selected	Phosphotransferase_Core_70_reduced	MP24 + R56	absent	absent	False	False
+selected	Phosphotransferase_Core_70_reduced	MP24 + CEPT1	absent	absent	False	False
+selected	Phosphotransferase_Core_70_reduced	CHPT1 + CEPT1	98.1/97	98.1/98	True	True
+selected	Phosphotransferase_Core_80	SELENOI side	100/100	100/100	True	True
+selected	Phosphotransferase_Core_80	MP24 + R56	absent	absent	False	False
+selected	Phosphotransferase_Core_80	MP24 + CEPT1	absent	absent	False	False
+selected	Phosphotransferase_Core_80	CHPT1 + CEPT1	95.7/97	95.7/97	True	True
+selected	Phosphotransferase_Full_70	SELENOI side	100/100	100/100	True	True
+selected	Phosphotransferase_Full_70	MP24 + R56	96.4/96	96.4/96	True	True
+selected	Phosphotransferase_Full_70	MP24 + CEPT1	absent	absent	False	False
+selected	Phosphotransferase_Full_70	CHPT1 + CEPT1	100/100	100/100	True	True
+selected	Phosphotransferase_Full_70_reduced	SELENOI side	100/100	100/100	True	True
+selected	Phosphotransferase_Full_70_reduced	MP24 + R56	97.2/96	97.2/96	True	True
+selected	Phosphotransferase_Full_70_reduced	MP24 + CEPT1	absent	absent	False	False
+selected	Phosphotransferase_Full_70_reduced	CHPT1 + CEPT1	100/98	100/98	True	True
+selected	Phosphotransferase_Full_80	SELENOI side	100/100	100/100	True	True
+selected	Phosphotransferase_Full_80	MP24 + R56	95.9/92	95.9/92	False	False
+selected	Phosphotransferase_Full_80	MP24 + CEPT1	absent	absent	False	False
+selected	Phosphotransferase_Full_80	CHPT1 + CEPT1	100/100	100/100	True	True
+fixed	Core	SELENOI side	100/100	100/100	True	True
+fixed	Core	MP24 + R56	90.2/62	90.2/62	False	False
+fixed	Core	MP24 + CEPT1	absent	absent	False	False
+fixed	Core	CHPT1 + CEPT1	96.5/93	96.5/93	False	False
+fixed	Full	SELENOI side	100/100	100/100	True	True
+fixed	Full	MP24 + R56	97.8/96	97.8/96	True	True
+fixed	Full	MP24 + CEPT1	absent	absent	False	False
+fixed	Full	CHPT1 + CEPT1	100/99	100/99	True	True
+fixed	Matched	SELENOI side	100/100	100/100	True	True
+fixed	Matched	MP24 + R56	89.9/68	89.9/68	False	False
+fixed	Matched	MP24 + CEPT1	absent	absent	False	False
+fixed	Matched	CHPT1 + CEPT1	98.7/88	98.7/88	False	False
+fixed	Outside	SELENOI side	100/100	100/100	True	True
+fixed	Outside	MP24 + R56	96.3/93	96.3/93	False	False
+fixed	Outside	MP24 + CEPT1	absent	absent	False	False
+fixed	Outside	CHPT1 + CEPT1	100/99	100/99	True	True
+sensitivity	Kinase_Full_70	ETNK | CHK	100/100	100/100	True	True
+sensitivity	Kinase_Full_70	MP4 + R80	98.8/99	98.2/99	True	True
+sensitivity	Kinase_Full_70	MP6 + R120	99.7/100	100/100	True	True
+sensitivity	Kinase_Full_70	MP4 + MP5 + R80 + R11	82.3/87	81.8/84	False	False
+sensitivity	Kinase_Full_80	ETNK | CHK	100/100	100/100	True	True
+sensitivity	Kinase_Full_80	MP4 + R80	99.1/100	98.9/99	True	True
+sensitivity	Kinase_Full_80	MP6 + R120	99.5/100	99.6/100	True	True
+sensitivity	Kinase_Full_80	MP4 + MP5 + R80 + R11	83.8/86	79.8/78	False	False
+sensitivity	Phosphotransferase_Full_70	SELENOI side	100/100	100/100	True	True
+sensitivity	Phosphotransferase_Full_70	MP24 + R56	96.4/96	96.1/92	True	False
+sensitivity	Phosphotransferase_Full_70	MP24 + CEPT1	absent	absent	False	False
+sensitivity	Phosphotransferase_Full_70	CHPT1 + CEPT1	100/100	100/99	True	True
+sensitivity	Phosphotransferase_Full_70_reduced	SELENOI side	100/100	100/100	True	True
+sensitivity	Phosphotransferase_Full_70_reduced	MP24 + R56	97.2/96	95.3/93	True	False
+sensitivity	Phosphotransferase_Full_70_reduced	MP24 + CEPT1	absent	absent	False	False
+sensitivity	Phosphotransferase_Full_70_reduced	CHPT1 + CEPT1	100/98	100/97	True	True
+sensitivity	Phosphotransferase_Full_80	SELENOI side	100/100	100/100	True	True
+sensitivity	Phosphotransferase_Full_80	MP24 + R56	95.9/92	92.9/86	False	False
+sensitivity	Phosphotransferase_Full_80	MP24 + CEPT1	absent	absent	False	False
+sensitivity	Phosphotransferase_Full_80	CHPT1 + CEPT1	100/100	100/99	True	True
+extension	Phosphotransferase_Full_70	SELENOI side	100/100	100/100	True	True
+extension	Phosphotransferase_Full_70	MP24 + R56	96.4/96	97.8/97	True	True
+extension	Phosphotransferase_Full_70	MP24 + CEPT1	absent	absent	False	False
+extension	Phosphotransferase_Full_70	CHPT1 + CEPT1	100/100	100/100	True	True

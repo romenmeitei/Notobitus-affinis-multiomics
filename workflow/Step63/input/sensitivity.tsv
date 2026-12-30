@@ -1,0 +1,5 @@
+test	suffixes	retained_area	lipid_pct	acid_pct	leader
+Original		3686840.9818	27.986206405	15.41747928	Lipids and lipid-like molecules
+538 pair	1329,1397	3554384.6998	25.302569107	15.992020911	Lipids and lipid-like molecules
+338 pair plus 282	1348,1357,0933	3267241.5748	18.737748831	17.397487496	Lipids and lipid-like molecules
+All five	1329,1397,1348,1357,0933	3134785.2928	15.304117928	18.13259574	Organic acids and derivatives

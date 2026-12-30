@@ -1,0 +1,147 @@
+{
+  "Step43": [
+    "Step43.tsv"
+  ],
+  "Step44": [
+    "Domain_hits.tsv",
+    "Domain_pairs.tsv"
+  ],
+  "Step47C": [
+    "membership.tsv",
+    "alignment_qc.tsv",
+    "columns.tsv",
+    "core_identity.tsv",
+    "species.tsv"
+  ],
+  "Step49": [
+    "runs.tsv",
+    "placements.tsv",
+    "topology_RF.tsv",
+    "bipartitions.tsv"
+  ],
+  "Step49B": [
+    "identities.tsv",
+    "boundaries.tsv",
+    "columns.tsv",
+    "common_sites.tsv",
+    "distance_check.tsv"
+  ],
+  "Step49C": [
+    "audit.tsv",
+    "splits.tsv",
+    "support.tsv"
+  ],
+  "Step50": [
+    "signals.tsv",
+    "sensitivity.tsv"
+  ],
+  "Step51": [
+    "area_check.tsv"
+  ],
+  "Step52": [
+    "stress.tsv",
+    "coelution.tsv",
+    "fragment_screen.tsv"
+  ],
+  "Step53": [
+    "products.tsv",
+    "windows.tsv",
+    "correlations.tsv",
+    "events.tsv"
+  ],
+  "Step55": [
+    "grid.tsv",
+    "omit_one.tsv",
+    "scans.tsv"
+  ],
+  "Step56": [
+    "features.tsv",
+    "products.tsv"
+  ],
+  "Step56B": [
+    "passing.tsv",
+    "traces.tsv",
+    "sensitivity.tsv",
+    "coverage.tsv",
+    "local_events.tsv",
+    "neighbors.tsv"
+  ],
+  "Step57": [
+    "evidence.tsv",
+    "scenarios.tsv",
+    "node_audit.tsv"
+  ],
+  "Step58": [
+    "inventory.tsv",
+    "coverage.tsv",
+    "evidence.tsv",
+    "profiles.tsv",
+    "priority.tsv",
+    "mass134.tsv"
+  ],
+  "Step59": [
+    "relationships.tsv",
+    "features.tsv",
+    "spectra.tsv",
+    "positive_events.tsv"
+  ],
+  "Step59B": [
+    "summary.tsv",
+    "series.tsv",
+    "windows.tsv",
+    "events.tsv"
+  ],
+  "Step60": [
+    "summary.tsv",
+    "profiles.tsv",
+    "groups.tsv",
+    "decisions.tsv"
+  ],
+  "Step61": [
+    "lipid_review.tsv",
+    "profiles.tsv",
+    "sensitivity.tsv",
+    "product_checks.tsv",
+    "amide_exclusions.tsv"
+  ],
+  "Step62": [
+    "targets.tsv",
+    "precursor_hits.tsv"
+  ],
+  "Step62B": [
+    "audit.tsv",
+    "events.tsv",
+    "matched_energy.tsv",
+    "sensitivity.tsv",
+    "windows.tsv",
+    "sample_traces.tsv",
+    "blank_traces.tsv"
+  ],
+  "Step63": [
+    "inventory.tsv",
+    "priority.tsv",
+    "summary.tsv"
+  ],
+  "Step64": [
+    "subsets.tsv",
+    "minimal.tsv",
+    "influence.tsv"
+  ],
+  "Step65": [
+    "yeast.tsv",
+    "powder.tsv",
+    "external_mass.tsv",
+    "comparison.tsv",
+    "grid.tsv",
+    "ranks.tsv",
+    "powder_rank.tsv"
+  ],
+  "Step66": [
+    "runs.tsv",
+    "per_run.tsv",
+    "screen.tsv",
+    "crosswalk.tsv",
+    "apices.tsv",
+    "leave_one_blank_out.tsv"
+  ]
+}

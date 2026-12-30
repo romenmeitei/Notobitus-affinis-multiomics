@@ -1,0 +1,11 @@
+Tree	Model	Tips	Sites	MP24_R56	MP24_CEPT1	MP24_CHPT1	MP27_SELENOI_R123	MP27_SELENOI_pair	MP27_R123	CHPT1_CEPT1
+Selected_Core_70	MTZOA+G4	11	131	absent	absent	absent	100/100	absent	88.3/89	97.9/98
+Selected_Core_70_reduced	MTZOA+G4	9	131	absent	absent	absent	not sampled	99.7/100	not sampled	98.1/97
+Selected_Core_80	MTZOA+G4	11	119	absent	absent	absent	100/100	absent	88/91	95.7/97
+Selected_Full_70	LG+F+G4	11	380	96.4/96	absent	absent	100/100	absent	93.2/90	100/100
+Selected_Full_70_reduced	LG+F+G4	9	384	97.2/96	absent	absent	not sampled	100/100	not sampled	100/98
+Selected_Full_80	LG+F+G4	11	366	95.9/92	absent	absent	100/100	absent	93.2/88	100/100
+Fixed_Core	LG+G4	11	131	90.2/62	absent	absent	100/100	absent	89.4/94	96.5/93
+Fixed_Full	LG+G4	11	380	97.8/96	absent	absent	100/100	absent	94.7/91	100/99
+Fixed_Matched	LG+G4	11	145	89.9/68	absent	absent	100/100	absent	88.2/96	98.7/88
+Fixed_Outside	LG+G4	11	235	96.3/93	absent	absent	100/100	34.3/54	absent	100/99

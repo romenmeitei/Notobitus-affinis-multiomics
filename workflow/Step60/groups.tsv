@@ -1,0 +1,45 @@
+grouping	root	n	members	original_pct	labels	conflict
+Reviewed	NEG_A_F0132	2	NEG_A_F0133,NEG_A_F0132	0.8278382209	Organic acids and derivatives	False
+Reviewed	POS_A_F0041	2	POS_A_F0041,POS_A_F0042	0.7876387168	Organic nitrogen compounds	False
+Reviewed	POS_A_F0059	2	POS_A_F0059,POS_A_F0061	0.3658986017	Nucleosides, nucleotides, and analogues	False
+Reviewed	POS_A_F0316	2	POS_A_F0316,POS_A_F0317	0.2695113255	Organic acids and derivatives; Organoheterocyclic compounds	True
+Reviewed	POS_A_F1348	2	POS_A_F1348,POS_A_F1357	10.20392151	Lipids and lipid-like molecules	False
+Series	NEG_A_F0132	2	NEG_A_F0133,NEG_A_F0132	0.8278382209	Organic acids and derivatives	False
+Series	POS_A_F0041	2	POS_A_F0041,POS_A_F0042	0.7876387168	Organic nitrogen compounds	False
+Series	POS_A_F0059	2	POS_A_F0059,POS_A_F0061	0.3658986017	Nucleosides, nucleotides, and analogues	False
+Series	POS_A_F0316	2	POS_A_F0316,POS_A_F0317	0.2695113255	Organic acids and derivatives; Organoheterocyclic compounds	True
+Series	POS_A_F1243	6	POS_A_F1255,POS_A_F1256,POS_A_F1257,POS_A_F1270,POS_A_F1243,POS_A_F1271	17.37930364	Benzenoids; Organic acids and derivatives; Organic oxygen compounds	True
+Series	POS_A_F1348	2	POS_A_F1348,POS_A_F1357	10.20392151	Lipids and lipid-like molecules	False
+Expanded	NEG_A_F0022	2	NEG_A_F0023,NEG_A_F0022	0.0954239517		False
+Expanded	NEG_A_F0055	2	NEG_A_F0055,NEG_A_F0056	0.1046031711	Organic acids and derivatives	False
+Expanded	NEG_A_F0132	2	NEG_A_F0133,NEG_A_F0132	0.8278382209	Organic acids and derivatives	False
+Expanded	NEG_A_F0137	2	NEG_A_F0137,NEG_A_F0140	2.019737507	Benzenoids; Lipids and lipid-like molecules	True
+Expanded	NEG_A_F0146	2	NEG_A_F0147,NEG_A_F0146	0.3164107968		False
+Expanded	NEG_A_F0306	2	NEG_A_F0306,NEG_A_F0310	4.042150142		False
+Expanded	POS_A_F0009	2	POS_A_F0022,POS_A_F0009	0.1863798502		False
+Expanded	POS_A_F0021	2	POS_A_F0025,POS_A_F0021	0.2813910106		False
+Expanded	POS_A_F0041	2	POS_A_F0041,POS_A_F0042	0.7876387168	Organic nitrogen compounds	False
+Expanded	POS_A_F0051	2	POS_A_F0051,POS_A_F0052	0.06857100299		False
+Expanded	POS_A_F0059	2	POS_A_F0059,POS_A_F0061	0.3658986017	Nucleosides, nucleotides, and analogues	False
+Expanded	POS_A_F0083	2	POS_A_F0083,POS_A_F0085	0.0771597488	Organoheterocyclic compounds	False
+Expanded	POS_A_F0316	2	POS_A_F0316,POS_A_F0317	0.2695113255	Organic acids and derivatives; Organoheterocyclic compounds	True
+Expanded	POS_A_F0369	3	POS_A_F0375,POS_A_F0371,POS_A_F0369	0.1102042431	Organic acids and derivatives	False
+Expanded	POS_A_F0546	2	POS_A_F0547,POS_A_F0546	0.7901430966	Organic acids and derivatives	False
+Expanded	POS_A_F0706	2	POS_A_F0707,POS_A_F0706	0.07544586121	Lipids and lipid-like molecules	False
+Expanded	POS_A_F0825	5	POS_A_F0828,POS_A_F0825,POS_A_F0826,POS_A_F0829,POS_A_F0827	1.404513513	Lipids and lipid-like molecules	False
+Expanded	POS_A_F0848	2	POS_A_F0849,POS_A_F0848	0.3736571978	Lipids and lipid-like molecules; Organic acids and derivatives	True
+Expanded	POS_A_F0928	2	POS_A_F0928,POS_A_F0929	0.04491768992		False
+Expanded	POS_A_F1030	2	POS_A_F1031,POS_A_F1030	0.4483248364	Lipids and lipid-like molecules	False
+Expanded	POS_A_F1179	2	POS_A_F1181,POS_A_F1179	1.477072575	Lipids and lipid-like molecules	False
+Expanded	POS_A_F1227	2	POS_A_F1227,POS_A_F1228	0.1998387518		False
+Expanded	POS_A_F1243	6	POS_A_F1255,POS_A_F1256,POS_A_F1257,POS_A_F1270,POS_A_F1243,POS_A_F1271	17.37930364	Benzenoids; Organic acids and derivatives; Organic oxygen compounds	True
+Expanded	POS_A_F1348	2	POS_A_F1348,POS_A_F1357	10.20392151	Lipids and lipid-like molecules	False
+Expanded	POS_A_F1381	2	POS_A_F1381,POS_A_F1382	1.11121679	Benzenoids	False
+Expanded	POS_A_F1427	4	POS_A_F1430,POS_A_F1427,POS_A_F1428,POS_A_F1429	1.084795778	Organic acids and derivatives	False
+Expanded	POS_A_F1601	3	POS_A_F1601,POS_A_F1604,POS_A_F1603	0.9154468111	Lipids and lipid-like molecules	False
+Expanded	POS_A_F1703	4	POS_A_F1705,POS_A_F1703,POS_A_F1704,POS_A_F1706	0.2242455002	Organic acids and derivatives	False
+Expanded	POS_A_F1812	3	POS_A_F1813,POS_A_F1814,POS_A_F1812	1.025913572	Organic acids and derivatives	False
+Expanded	POS_A_F1823	2	POS_A_F1823,POS_A_F1824	0.6742254608	Organic acids and derivatives	False
+Expanded	POS_A_F1833	2	POS_A_F1833,POS_A_F1836	0.180481196		False
+Expanded	POS_A_F1881	2	POS_A_F1882,POS_A_F1881	0.3295040567	Organic acids and derivatives	False
+Expanded	POS_A_F2103	2	POS_A_F2103,POS_A_F2105	1.624563405	Benzenoids	False

@@ -1,0 +1,17 @@
+Matrix	N	Columns	Informative	Unique_rows	X_count	Omitted
+Kinase_Full_70	11	335	243	11	0	
+Kinase_Full_80	11	320	236	11	0	
+Kinase_Core_70	11	287	205	11	0	
+Kinase_Core_80	11	282	203	11	0	
+Cytidylyltransferase_Full_70	11	271	200	11	0	
+Cytidylyltransferase_Full_80	11	257	192	11	0	
+Cytidylyltransferase_Full_70_reduced	10	273	194	10	0	CHOL_REF_0066
+Cytidylyltransferase_Primary_70	11	126	85	11	0	
+Cytidylyltransferase_Primary_80	11	126	85	11	0	
+Cytidylyltransferase_Primary_70_reduced	10	126	84	10	0	CHOL_REF_0066
+Phosphotransferase_Full_70	11	380	267	11	0	
+Phosphotransferase_Full_80	11	366	259	11	0	
+Phosphotransferase_Full_70_reduced	9	384	206	9	0	CHOL_REF_0045;CHOL_REF_0123
+Phosphotransferase_Core_70	11	131	70	10	0	
+Phosphotransferase_Core_80	11	119	67	10	0	
+Phosphotransferase_Core_70_reduced	9	131	54	9	0	CHOL_REF_0045;CHOL_REF_0123

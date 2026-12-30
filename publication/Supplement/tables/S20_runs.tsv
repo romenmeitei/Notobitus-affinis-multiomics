@@ -1,0 +1,5 @@
+role	file	bytes	SHA256	MS1	MS2	modes	ProteoWizard	MassHunter	processing
+NEG_blank	neg-Solvent.mzML	53899665	c825239f18040f35e7b1e1627a88705a0ddfe05a96ec57971b3b4eaad5eec991	414	3600	centroid	4.0.26337	8.0	Conversion to mzML | command-line parameters | peak picking | Agilent/MassHunter peak picking
+NEG_sample	neg-Rojen_powder_MS2.mzML	46643149	15908453bb3d558a67e3cf22f436d6fe37d1f3b2bafcedf7c90167eb47d2916c	404	3616	centroid	4.0.26337	8.0	Conversion to mzML | command-line parameters | peak picking | Agilent/MassHunter peak picking
+POS_blank	Solvent_MS2.mzML	48406028	c52be827d7f1c6f392aa06439243fac9342d5007992c8574ea44317d146f6719	412	3601	centroid	4.0.26337	8.0	Conversion to mzML | command-line parameters | peak picking | Agilent/MassHunter peak picking
+POS_sample	Rojen_powder_MS2.mzML	47981280	5f6f4801d3f1400fa2e6a9e2c7ef44785faa04ddd92ff9cff7c0ca3f20b1637d	404	3615	centroid	4.0.26337	8.0	Conversion to mzML | command-line parameters | peak picking | Agilent/MassHunter peak picking

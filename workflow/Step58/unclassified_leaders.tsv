@@ -1,0 +1,21 @@
+Feature	Polarity	Provisional_group_ID	Aligned_mz	Aligned_RT_min	Sample_area	area_pct	Curation_tier	Raw_background_category	Persistent_blank_signal	flag14	spectral_review	Cosine	Accession	Still_pass	report_as	Priority_publication_confidence	Confirmed_identity	review	ClassyFire_superclass	ClassyFire_superclass_p	ClassyFire_class	ClassyFire_class_p	ClassyFire_subclass	ClassyFire_subclass_p	ClassyFire_most_specific	ClassyFire_most_specific_p	NPC_pathway	NPC_pathway_p	NPC_superclass	NPC_superclass_p	NPC_class	NPC_class_p
+POS_A_F1257	POS	S_POS_A_F1257	686.2026795	9.500517	122220.83	3.315055643	A	Strongly_sample_enriched	NO	False	No query						False															
+NEG_A_F0317	NEG	S_NEG_A_F0317	134.8946452	8.500334	117949.95	9.985516073	B	Strongly_sample_enriched	YES	False	No primary match						False															
+NEG_A_F0362	NEG	S_NEG_A_F0362	134.8946415	9.132633	62353.37	5.278769328	B	Strongly_sample_enriched	YES	False	No primary match						False															
+POS_A_F1806	POS	S_POS_A_F1806	686.4396716	12.072117	56350.94	1.528434242	B	Sample_enriched	YES	False	No query						False															
+POS_A_F1356	POS	S_POS_A_F1356	561.5052646	9.83575	53685.285	1.456132371	C	Low_sample_enrichment	YES	False	No query						False															
+NEG_A_F0306	NEG	S_NEG_A_F0306	115.9206926	8.500334	44392.75	3.758242531	C	Moderate_sample_enrichment	YES	False	No primary match						False															
+POS_A_F1377	POS	S_POS_A_F1377	539.5233151	9.9102335	37053.32	1.00501541	C	Low_sample_enrichment	YES	False	No query						False															
+POS_A_F1381	POS	S_POS_A_F1381	686.2026159	9.9102335	29308.535	0.7949497997	A	Strongly_sample_enriched	NO	False	No query						False															
+NEG_A_F0659	NEG	S_NEG_A_F0659	126.8810149	13.411384	28864.111	2.443604633	D	Blank_dominant	YES	False	No primary match						False															
+NEG_A_F0101	NEG	S_NEG_A_F0101	112.9856099	3.9968667	28610.246	2.422112695	D	Blank_dominant	YES	False	No primary match						False															
+POS_A_F1243	POS	S_POS_A_F1243	688.2011499	9.46325	26638.96	0.7225416049	A	Strongly_sample_enriched	NO	False	No query						False															
+NEG_A_F0308	NEG	S_NEG_A_F0308	116.9284656	8.500334	26169.744	2.215502417	B	Sample_enriched	YES	False	No primary match						False															
+NEG_A_F0302	NEG	S_NEG_A_F0302	100.9335662	8.500334	24886.469	2.106861734	C	Moderate_sample_enrichment	YES	False	No primary match						False															
+NEG_A_F0315	NEG	S_NEG_A_F0315	132.9234564	8.500334	22845.76	1.934097502	C	Moderate_sample_enrichment	YES	False	No primary match						False															
+NEG_A_F0293	NEG	S_NEG_A_F0293	136.891706	8.35155	21418.352	1.813254674	B	Strongly_sample_enriched	NO	False	No query						False															
+NEG_A_F0363	NEG	S_NEG_A_F0363	136.8917301	9.132633	20687.363	1.751369931	B	Strongly_sample_enriched	YES	False	No query						False															
+POS_A_F2156	POS	S_POS_A_F2156	125.9864064	13.1523	19717.871	0.5348175063	C	Low_sample_enrichment	NO	False	No primary match						False			0.634		0.533				0.533		0.356		0.358		0.358
+POS_A_F1340	POS	S_POS_A_F1340	360.3240666	9.798483	16162.121	0.4383731514	A	Strongly_sample_enriched	NO	False	No primary match						False															
+POS_A_F1797	POS	S_POS_A_F1797	1326.903437	12.034783	15908.151	0.4314845983	B	Strongly_sample_enriched	NO	False	No query						False															
+POS_A_F1813	POS	S_POS_A_F1813	1347.882463	12.072117	15349.625	0.4163354231	B	Strongly_sample_enriched	NO	False	No primary match						False															

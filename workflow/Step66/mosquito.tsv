@@ -1,0 +1,24 @@
+label	deposited_level	source	RT	time_group	reported	positive	median_signal	blank_entries
+Choline	Level 1	in house mzVault library	16.199	06h	3.0	3.0	837881448.7	0.0
+Choline	Level 1	in house mzVault library	16.199	24h	3.0	3.0	4918777972.0	0.0
+Choline	Level 1	in house mzVault library	16.199	38h	3.0	3.0	6264748188.0	0.0
+Glycerylphosphorylcholine	Level 1	in house mzVault library	11.925	06h	3.0	3.0	60573670.1	0.0
+Glycerylphosphorylcholine	Level 1	in house mzVault library	11.925	24h	3.0	3.0	505204966.5	0.0
+Glycerylphosphorylcholine	Level 1	in house mzVault library	11.925	38h	3.0	3.0	82341546.89	0.0
+Phosphocholine	Level 1	in house mzVault library	14.249	06h	3.0	3.0	4057081627.0	0.0
+Phosphocholine	Level 1	in house mzVault library	14.249	24h	3.0	3.0	1390418350.0	0.0
+Phosphocholine	Level 1	in house mzVault library	14.249	38h	3.0	3.0	755439397.5	0.0
+Phosphocholine, based on RT	Level 3	in house RT database	15.125	06h	3.0	3.0	1155439.491	0.0
+Phosphocholine, based on RT	Level 3	in house RT database	15.125	24h	3.0	3.0	3569133.874	0.0
+Phosphocholine, based on RT	Level 3	in house RT database	15.125	38h	3.0	3.0	722074.6895	0.0
+CDP-Choline, potentially	Level 3	mzCloud	13.038	06h	3.0	3.0	1441682.385	0.0
+CDP-Choline, potentially	Level 3	mzCloud	13.038	24h	3.0	3.0	6978446.175	0.0
+CDP-Choline, potentially	Level 3	mzCloud	13.038	38h	3.0	3.0	7269951.109	0.0
+Erucamide	Level 2	mzCloud	2.051	06h	3.0	3.0	1670513.192	0.0
+Erucamide	Level 2	mzCloud	2.051	24h	3.0	3.0	16720118.03	0.0
+Erucamide	Level 2	mzCloud	2.051	38h	3.0	3.0	12246651.08	0.0
+Oleamide	no exact label							
+Uric acid	Level 2	mzCloud	9.894	06h	3.0	3.0	2965307.945	0.0
+Uric acid	Level 2	mzCloud	9.894	24h	3.0	3.0	16831522.05	0.0
+Uric acid	Level 2	mzCloud	9.894	38h	3.0	3.0	44139323.22	0.0
+Protocatechuic aldehyde	no exact label							

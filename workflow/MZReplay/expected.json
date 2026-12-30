@@ -1,0 +1,30 @@
+{
+  "POS_sample": {
+    "file": "01_mzML\\positive\\Rojen_powder_MS2.mzML",
+    "sha256": "5f6f4801d3f1400fa2e6a9e2c7ef44785faa04ddd92ff9cff7c0ca3f20b1637d",
+    "MS1_scans": 404,
+    "median_scan_interval_sec": 2.231999999999914,
+    "extracted_features": 240
+  },
+  "POS_blank": {
+    "file": "01_mzML\\positive\\Solvent_MS2.mzML",
+    "sha256": "c52be827d7f1c6f392aa06439243fac9342d5007992c8574ea44317d146f6719",
+    "MS1_scans": 412,
+    "median_scan_interval_sec": 2.2310000000400088,
+    "extracted_features": 240
+  },
+  "NEG_sample": {
+    "file": "01_mzML\\negative\\neg-Rojen_powder_MS2.mzML",
+    "sha256": "15908453bb3d558a67e3cf22f436d6fe37d1f3b2bafcedf7c90167eb47d2916c",
+    "MS1_scans": 404,
+    "median_scan_interval_sec": 2.231984375039975,
+    "extracted_features": 124
+  },
+  "NEG_blank": {
+    "file": "01_mzML\\negative\\neg-Solvent.mzML",
+    "sha256": "c825239f18040f35e7b1e1627a88705a0ddfe05a96ec57971b3b4eaad5eec991",
+    "MS1_scans": 414,
+    "median_scan_interval_sec": 2.2310000000400088,
+    "extracted_features": 124
+  }
+}

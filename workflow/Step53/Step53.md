@@ -1,0 +1,29 @@
+# Step 53B | Positive-mode interference and spectral sensitivity
+
+**Decision.** Keep POS_A_F0006 as a sample-enriched choline-like feature. The GPC assignment has stronger multi-ion support. Lead with a confidence-graded profile of the Notobitus affinis powder extract. Avoid claiming high free-choline content, nutritional value, independent molecular pools or active synthesis.
+
+## Manuscript-ready results
+
+The m/z 104.1071 feature peaked at 0.49537 min, 2.23 s before m/z 258.1104 (putative glycerophosphocholine, GPC) and its candidate sodium adduct at m/z 280.0925. Across nine extraction settings, sample-to-solvent-blank area ratios for m/z 104 ranged from 415.8 to 1250.0. Sample areas varied from 59,134.9 to 59,829.8 intensity-minutes. Most ratio variability arose from the low blank signal. At ±10 ppm and ±0.20 min, the sample and blank areas were 59,641.8 and 65.83, respectively. The ratio of 906.0 is specific to this window. The original archived ratio of 440.6 used a separate integration workflow and remains the historical result. GPC showed no blank signal at ±5 or ±10 ppm in these windows. One blank centroid appeared at ±20 ppm, 15.14 ppm below the target at 0.36358 min.
+
+The GPC and candidate sodium-adduct traces had coincident maxima and a zero-lag Pearson correlation of 0.909 (11 scans). For m/z 104 and GPC, the zero-lag correlation was 0.511 (10 scans), rising to 0.932 when each m/z 104 observation was paired with GPC one scan later (nine pairs). These are descriptive correlations of sparsely sampled traces. The lag is one sampling interval and cannot demonstrate chromatographic resolution or establish a separate source for either ion.
+
+At recorded collision energy 20, the earlier m/z 104 spectrum (index 126) was dominated by m/z 60.08075. The earlier GPC spectrum (index 139) had a dominant product at m/z 104.10701. Excluding the dominant ion window from both query and reference reduced the untransformed cosine from 0.894 to 0.320 for choline and from 0.992 to 0.939 for GPC. Thus, the choline score depended strongly on one fragment. This perturbation is not an identification threshold. The existence of a collision-induced GPC product does not prove in-source fragmentation. A mixed contribution remains unresolved.
+
+## Event audit
+
+The extraction script recorded SHA256 values matching the historical sample and blank identifiers. The supplied export has 404 sample and 412 blank MS1 scans, each covering eight targets under three tolerances. The original mzML binaries were not independently rehashed here. Of the 99 broadly selected sample MS2 events, 27 were within ±20 ppm of a target (six each for choline, GPC, adenine and LPC 16:1, three for LPC 18:1). The remaining 72 sample events and all 90 blank events were near m/z 136.0734, approximately 83 ppm above adenine. They entered through the ±0.05 Da capture window. No targeted blank MS2 event passed the narrower filter. This does not establish a blank free of MS1 signal. Isolation offsets were unavailable, so precursor purity could not be verified.
+
+The adenine and F0058 channels have earlier maxima near 0.533 min in the wide windows. The adenine MS2 events near 0.706 and 0.743 min concern the later signal. Do not assign the whole integrated mass trace to the later feature. The 119.0354 product of adenine and the F0058 relationship remain a review flag. The broad signal near m/z 184 is an exploratory channel without a corresponding selected precursor. It cannot establish phosphocholine identity.
+
+## Reproducibility and scope
+
+Run python analyse.py Step52_raw_kozrdvcs.zip Notobitus_affinis_Metabolomics_Submission_Package.zip from a fresh directory with NumPy and Matplotlib installed. Paths may be absolute. The second archive provides the existing reference peak lists. The four reference lists used here correspond to choline, GPC, adenine and LPC 18:1. No library-wide search or estimate of false discovery was performed.
+
+- windows.tsv uses trapezoidal areas with linearly interpolated endpoints at ±0.10, 0.20 and 0.30 min around fixed sample feature times in both files. No retention shift, smoothing or baseline correction was applied. Zero blank areas yield NA. Both maximum and summed centroid intensities are included. Mass offsets are relative to extracted feature centers, not independent calibration errors.
+- correlations.tsv uses the midpoint of each pair of feature times with symmetric windows and no padding. Positive lag means the second trace is sampled later. No independent-replicate statistics are implied.
+- events.tsv includes all broad candidates. products.tsv reports the strongest centroid within ±0.005 Da of each listed probe below precursor minus 1 Da. All qualifying observations are from the sample.
+- library_sensitivity.tsv uses one-to-one greedy matching in descending intensity-product order, untransformed intensity cosine and fragments below precursor minus 1 Da. Tests use ±0.005 and ±0.010 Da, with either no intensity cutoff or 1% of each original spectrum maximum. Scores use an alternative processing definition and should not replace prior curated library scores. In leave_one_ion.tsv, a ±0.010 Da exclusion is applied to both spectra before matching at ±0.005 Da without intensity filtering. The test uses selected high-signal spectra. Scores from different energy settings also reflect acquisition time and signal intensity.
+- Step53.svg and Step53.png show the sample profiles, matched blank trace, sensitivity grid and GPC product ions. Values are from one sample file and one solvent blank. Sensitivity settings are not biological replicates.
+
+**Next computational priority.** Apply a consistent spectral specificity analysis to the wider candidate library, including competing structures and matched decoys where defensible. Retain scan-level provenance and report unsupported cases. The four selected reference comparisons alone cannot establish library-wide specificity.
